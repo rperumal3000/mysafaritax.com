@@ -1,8 +1,6 @@
-import { Box, Button, Card, CardContent, Chip, Container, Stack, Typography } from '@mui/material';
+import { Box, Container, Typography } from '@mui/material';
 import type { ReactNode } from 'react';
-import { formatPrice, type Service } from '../lib/catalog';
 import { goldLight, navy } from '../theme';
-import { Link } from './Link';
 
 export function PageHeader({ title, subtitle }: { title: string; subtitle?: string }) {
   return (
@@ -15,28 +13,34 @@ export function PageHeader({ title, subtitle }: { title: string; subtitle?: stri
   );
 }
 
-export function Grid({ children }: { children: ReactNode }) {
+export function Grid({ children, columns = 3 }: { children: ReactNode; columns?: 2 | 3 | 4 }) {
   return (
-    <Box sx={{ display: 'grid', gap: 2.5, gridTemplateColumns: { xs: '1fr', sm: 'repeat(2, minmax(0, 1fr))', md: 'repeat(3, minmax(0, 1fr))' } }}>
+    <Box sx={{ display: 'grid', gap: 2.5, gridTemplateColumns: { xs: 'minmax(0, 1fr)', sm: 'repeat(2, minmax(0, 1fr))', md: `repeat(${columns}, minmax(0, 1fr))` } }}>
       {children}
     </Box>
   );
 }
 
-export function ServiceCard({ service }: { service: Service }) {
+/** One section of the single-page home screen. */
+export function Section({ id, eyebrow, title, intro, shaded, children }: { id: string; eyebrow: string; title: string; intro?: string; shaded?: boolean; children: ReactNode }) {
   return (
-    <Card variant="outlined" sx={{ display: 'flex' }}>
-      <CardContent sx={{ display: 'flex', flexDirection: 'column', flex: 1 }}>
-        <Stack spacing={1.5} sx={{ flex: 1, alignItems: 'flex-start' }}>
-          <Chip size="small" label={service.category === 'individual' ? 'Individual' : 'Business'} />
-          <Typography variant="h4" component="h3">{service.name}</Typography>
-          {service.description && <Typography variant="body2" color="text.secondary">{service.description}</Typography>}
-          <Typography color="secondary" sx={{ fontWeight: 800, mt: 'auto !important' }}>{formatPrice(service)}</Typography>
-          <Button component={Link} href={`/product/${service.slug}/`} variant="outlined" aria-label={`View details: ${service.name}`}>
-            View details
-          </Button>
-        </Stack>
-      </CardContent>
-    </Card>
+    <Box component="section" id={id} aria-labelledby={`${id}-title`} sx={{ scrollMarginTop: 76, py: { xs: 6, md: 9 }, bgcolor: shaded ? 'white' : 'transparent' }}>
+      <Container maxWidth="lg">
+        <Typography sx={{ color: 'secondary.main', fontSize: 11, fontWeight: 800, letterSpacing: '.15em', textTransform: 'uppercase', mb: 1 }}>{eyebrow}</Typography>
+        <Typography variant="h2" id={`${id}-title`} sx={{ maxWidth: 760 }}>{title}</Typography>
+        {intro && <Typography color="text.secondary" sx={{ mt: 2, maxWidth: 760 }}>{intro}</Typography>}
+        <Box sx={{ mt: 4 }}>{children}</Box>
+      </Container>
+    </Box>
+  );
+}
+
+export function InfoCard({ title, text, children }: { title: string; text?: string; children?: ReactNode }) {
+  return (
+    <Box sx={{ bgcolor: 'white', border: '1px solid #e3e8f0', borderRadius: 1.5, p: 3 }}>
+      <Typography variant="h4" component="h3" gutterBottom>{title}</Typography>
+      {text && <Typography variant="body2" color="text.secondary">{text}</Typography>}
+      {children}
+    </Box>
   );
 }

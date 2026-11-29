@@ -1,0 +1,96 @@
+{
+ "title": "Legal",
+ "sourceModified": "2026-11-29",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Policies and terms for MySafariTax websites and services, provided by Safari Tax LLC."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Current policies"
+  },
+  {
+   "type": "links",
+   "links": [
+    {
+     "label": "Privacy Statement",
+     "href": "/privacy/",
+     "note": "What information we handle, why, and your choices."
+    },
+    {
+     "label": "Security",
+     "href": "/security/",
+     "note": "How we protect information and how you can protect yourself."
+    },
+    {
+     "label": "Terms of Service",
+     "href": "/terms-of-service/",
+     "note": "The terms for using this website and requesting services."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Additional and earlier documents"
+  },
+  {
+   "type": "paragraph",
+   "text": "These documents date from the earlier version of our website. Where one applied to a service you purchased, contact us if you have questions about it."
+  },
+  {
+   "type": "links",
+   "links": [
+    {
+     "label": "Terms of Use",
+     "href": "/safari-tax-llc-terms-of-use/",
+     "note": "Safari Tax LLC terms of use."
+    },
+    {
+     "label": "Online Tax Preparation Terms",
+     "href": "/my-safari-tax-terms-of-use/",
+     "note": "Terms for online tax preparation, tax year 2018."
+    },
+    {
+     "label": "Terms of Service (earlier)",
+     "href": "/mysafaritax-terms-of-service/",
+     "note": "Earlier MySafariTax terms of service."
+    },
+    {
+     "label": "Privacy Statement (2018)",
+     "href": "/privacy-statement-2018/",
+     "note": "Earlier privacy statement."
+    },
+    {
+     "label": "Quality and Security Policy",
+     "href": "/quality-and-security/",
+     "note": "Quality assurance and earlier security and privacy policy."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Names and content"
+  },
+  {
+   "type": "paragraph",
+   "text": "The MySafariTax name and the content of this website belong to Safari Tax LLC or its licensors. Other product and company names, such as QuickBooks, belong to their owners and are used only to identify their products. No endorsement is implied."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Legal notices"
+  },
+  {
+   "type": "paragraph",
+   "text": "Send legal notices in writing to the mailing address below and a copy by email."
+  },
+  {
+   "type": "paragraph",
+   "text": "Email support@mysafaritax.com or call +1 302-648-1234. Mail: MySafariTax, 9 E Loockerman St Ste 202, Dover, DE 19901-7347."
+  }
+ ]
+}

@@ -37,7 +37,7 @@ export function Header({ path }: { path: string }) {
           aria-expanded={open}
           aria-controls="header-navigation"
           onClick={() => setOpen(!open)}
-          sx={{ display: 'none', [mobile]: { display: 'inline-flex', ml: 'auto' } }}
+          sx={{ display: 'none', width: 44, height: 44, [mobile]: { display: 'inline-flex', ml: 'auto' } }}
         >
           {open ? <CloseIcon /> : <MenuIcon />}
         </IconButton>
@@ -59,7 +59,7 @@ export function Header({ path }: { path: string }) {
           }}
         >
           {mainNav.map(([label, href]) => (
-            <Link key={href} href={href} aria-current={current === href ? 'page' : undefined} onClick={() => setOpen(false)}>
+            <Link key={href} href={href} aria-current={current === href || (href === '/shop/' && current.startsWith('/product/')) ? 'page' : undefined} onClick={() => setOpen(false)}>
               {label}
             </Link>
           ))}

@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.2.0 — Single-page site and Shop
+
+- The home page is now one page with sections; menu links scroll to them.
+- Renamed Services to Shop. Each service has an icon, title, subtitle, detailed
+  description and price. Old service and product URLs open the Shop.
+- Rewrote page text in a corporate style. Left out the payroll accuracy guarantee,
+  free consultation, tax calculator and audit-representation promotions, and the team's
+  university credential from the new text. The full quality and security policy is unchanged.
+- Footer matches the USLN footer: brand, disclaimer, copyright and links.
+- Added Legal, Privacy, Security and Terms of Service pages and footer links. Earlier
+  policy documents stay available from the Legal page.
+- Mobile speed: the Shop loads only when opened, fonts no longer block the first screen,
+  hashed assets are cached long term, and off-screen Shop cards are not laid out.
+- Mobile design: 44px buttons, full-width actions and shorter Shop cards with "Read more".
+
 ## v1.1.0 — Header and footer
 
 - Header and footer now match the USLargestSalvageNetwork.com design: gold brand mark,

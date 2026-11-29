@@ -1,0 +1,90 @@
+{
+ "title": "Security",
+ "sourceModified": "2026-11-29",
+ "blocks": [
+  {
+   "type": "paragraph",
+   "text": "Last updated: November 29, 2026"
+  },
+  {
+   "type": "paragraph",
+   "text": "Tax and business records are sensitive. This page describes our approach and what you can do to stay safe."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "This website"
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "Pages are delivered over an encrypted HTTPS connection",
+    "Browser security headers restrict which resources the pages may load",
+    "This version has no sign-in, online forms or document upload"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Our policy for client information"
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "Access to personal information is limited to personnel who need it",
+    "Personnel with access are trained on security and compliance policies",
+    "Servers that store visitor information are backed up regularly",
+    "Safeguards include encryption, firewalls and secure passwords"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Send information safely"
+  },
+  {
+   "type": "paragraph",
+   "text": "Do not send Social Security numbers, card numbers, bank details or passwords by ordinary email or chat. Contact us first and we will agree how to receive sensitive documents."
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Recognize scams"
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "The IRS does not start contact by email, text message or social media to ask for personal or financial information",
+    "Be wary of urgent demands for payment, gift cards or wire transfers",
+    "Check the sender's address and type web addresses yourself instead of following unexpected links",
+    "If a message claiming to be from us seems unusual, call the number on this website before acting"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Protect your accounts"
+  },
+  {
+   "type": "bullets",
+   "items": [
+    "Use a unique, strong password for each account",
+    "Turn on multi-factor authentication where offered",
+    "Keep your devices and browser up to date"
+   ]
+  },
+  {
+   "type": "heading",
+   "level": 2,
+   "text": "Report a concern"
+  },
+  {
+   "type": "paragraph",
+   "text": "If you notice a security problem or suspect that your information has been misused, contact us promptly. Describe what you saw without including sensitive numbers."
+  },
+  {
+   "type": "paragraph",
+   "text": "Email support@mysafaritax.com or call +1 302-648-1234. Mail: MySafariTax, 9 E Loockerman St Ste 202, Dover, DE 19901-7347."
+  }
+ ]
+}

@@ -1,0 +1,387 @@
+{
+ "01": {
+  "subtitle": "Annual federal income tax return for US residents",
+  "description": "Preparation of your Form 1040 federal income tax return. We review your wage and income statements, filing status, dependents, deductions and credits, then prepare the return for your review before it is filed. Additional schedules and state returns are listed as separate services.",
+  "icon": "taxform"
+ },
+ "01a": {
+  "subtitle": "Federal return for nonresident taxpayers",
+  "description": "Preparation of Form 1040NR for people treated as nonresidents for US tax purposes who need to report US-source income. We review your residency status, visa history, income documents and any treaty position that may apply before preparing the return for your approval.",
+  "icon": "globe"
+ },
+ "02": {
+  "subtitle": "One state income tax return, priced per state",
+  "description": "Preparation of a state income tax return to accompany your federal filing. We review residency and part-year residency, income sourced to the state and available credits for tax paid elsewhere. The fee applies to each state return required.",
+  "icon": "map"
+ },
+ "03": {
+  "subtitle": "Reporting for miscellaneous income",
+  "description": "Assistance with Form 1099-MISC. We review the payments involved, confirm how they should be reported and prepare the related entries or form. Tell us whether you received the form or need to issue it so we can confirm the scope.",
+  "icon": "form1099"
+ },
+ "04": {
+  "subtitle": "Filing elections for married couples",
+  "description": "Help with a spousal election, such as choosing to treat a nonresident spouse as a US resident so that you can file jointly. We explain the eligibility conditions and the effect on worldwide income, then prepare the required election statement for signature.",
+  "icon": "people"
+ },
+ "05": {
+  "subtitle": "Foreign account and foreign asset reporting",
+  "description": "Preparation support for foreign financial reporting, including the FBAR (FinCEN Form 114) and FATCA reporting on Form 8938 where each applies. We gather account balances and institution details, check the filing conditions and prepare the filings for your review.",
+  "icon": "globe"
+ },
+ "06": {
+  "subtitle": "Local income tax returns",
+  "description": "Preparation of city, county or other local income tax returns where your residence or work location requires one. We confirm which local authority applies, reconcile any tax already withheld and prepare the return alongside your federal and state filings.",
+  "icon": "city"
+ },
+ "07": {
+  "subtitle": "Schedule A preparation",
+  "description": "Preparation of Schedule A for taxpayers who itemize. We review medical expenses, state and local taxes, mortgage interest, charitable gifts and other eligible items, and compare the total with the standard deduction so you can see which option applies better to you.",
+  "icon": "receipt"
+ },
+ "08": {
+  "subtitle": "Capital gains and losses, priced per page",
+  "description": "Preparation of Schedule D to report the sale of stocks, funds, property and other capital assets. We organize brokerage statements, cost basis and holding periods, and carry available losses where permitted. Pricing is per page.",
+  "icon": "chart"
+ },
+ "09": {
+  "subtitle": "Rental, royalty and pass-through income",
+  "description": "Preparation of Schedule E for rental property, royalties, partnerships, S corporations, estates and trusts. We review income, expenses, depreciation records and Schedule K-1 forms and prepare the schedule with your return.",
+  "icon": "house"
+ },
+ "10": {
+  "subtitle": "Help responding to tax notices and examinations",
+  "description": "Representation support when you receive a letter, notice or audit request from a tax authority. We read the notice with you, identify the response date, assemble supporting records and prepare the reply. Send us the notice early so there is time to respond.",
+  "icon": "audit"
+ },
+ "17c": {
+  "subtitle": "Individual Taxpayer Identification Number application",
+  "description": "Assistance applying for an ITIN with Form W-7 for people who need a US taxpayer number and are not eligible for a Social Security number. We explain the identity documents required, review your application package and guide you through submission.",
+  "icon": "idcard"
+ },
+ "20": {
+  "subtitle": "Planning for the year in progress",
+  "description": "A forward-looking review of your current-year income, withholding, estimated payments, deductions and credits. We identify items to act on before year end and outline what to keep on file, so there are fewer surprises when you prepare your return.",
+  "icon": "calendar"
+ },
+ "21": {
+  "subtitle": "Second look at your last three returns",
+  "description": "A review of up to three prior years of tax returns. We check for missed deductions or credits, inconsistencies and possible reasons to amend, then summarize our observations and recommended next steps. Preparing any amended return is agreed separately.",
+  "icon": "audit"
+ },
+ "22": {
+  "subtitle": "More time to file your return",
+  "description": "Preparation and filing of an extension request for your tax return. An extension gives more time to file, not more time to pay, so we help you estimate any balance due by the original deadline.",
+  "icon": "calendar"
+ },
+ "23": {
+  "subtitle": "Advice on incorporation and related questions",
+  "description": "A consultation on choosing and operating a business structure, or another tax question you want to talk through. We discuss your goals, ownership and expected income, explain the tax considerations of each option and agree on practical next steps.",
+  "icon": "handshake"
+ },
+ "24": {
+  "subtitle": "Ongoing guidance for your tax decisions",
+  "description": "Tax advisory and planning for decisions such as a change in employment, a property purchase or sale, investments or retirement contributions. We assess the likely tax effect and give you a clear plan of actions and records.",
+  "icon": "chart"
+ },
+ "11": {
+  "subtitle": "Forms 1065, 1120 and 1120-S",
+  "description": "Preparation of the annual federal income tax return for partnerships (Form 1065), C corporations (Form 1120) or S corporations (Form 1120-S). We work from your books, review balance sheet and owner activity, and prepare the return and owner schedules for review.",
+  "icon": "taxform"
+ },
+ "12": {
+  "subtitle": "Annual storage for your business records",
+  "description": "Yearly file storage for tax returns, accounting records and supporting documents, so that your key records are kept together. Contact us to confirm storage limits, access arrangements and retention terms before you subscribe.",
+  "icon": "vault"
+ },
+ "13": {
+  "subtitle": "Hourly support for entering business records",
+  "description": "Data entry of transactions, invoices, receipts and other business records into your accounting or business system. Work is billed by the hour. Share your source documents and preferred format so we can estimate the time required.",
+  "icon": "keyboard"
+ },
+ "14": {
+  "subtitle": "Monthly accounting for businesses with up to $25,000 in monthly income",
+  "description": "A monthly accounting package for small businesses covering bookkeeping, payroll, payroll tax filing and business tax filing. It is intended for businesses with up to $25,000 in monthly income. We confirm transaction volume and employee count before work begins.",
+  "icon": "ledger"
+ },
+ "14a": {
+  "subtitle": "One-hour units of accountant advice",
+  "description": "Consultation with an accountant on bookkeeping, financial records, cash flow or day-to-day accounting questions. Billed per hour. Send your questions and relevant statements in advance to make the most of the session.",
+  "icon": "handshake"
+ },
+ "14b": {
+  "subtitle": "One-hour units of CPA advice",
+  "description": "Consultation with a Certified Public Accountant on accounting, tax and financial reporting matters that call for CPA-level guidance. Billed per hour. Tell us the subject beforehand so the session can be prepared.",
+  "icon": "seal"
+ },
+ "15": {
+  "subtitle": "Monthly accounting for businesses with up to $150,000 in monthly income",
+  "description": "A monthly accounting package for medium-size businesses covering bookkeeping, payroll, payroll tax filing and business tax filing. It is intended for businesses with up to $150,000 in monthly income. We confirm transaction volume and employee count before work begins.",
+  "icon": "ledger"
+ },
+ "16": {
+  "subtitle": "Monthly accounting for larger businesses",
+  "description": "A monthly accounting package for large businesses covering bookkeeping, payroll, payroll tax filing and business tax filing. The listed fee applies for every $150,000 of monthly income. We confirm your volume and the resulting fee before work begins.",
+  "icon": "bank"
+ },
+ "17": {
+  "subtitle": "LLC, S corporation or C corporation setup",
+  "description": "Formation of your new LLC or corporation, including obtaining the federal Employer Identification Number, preparing an operating agreement and assistance opening bank accounts. We confirm the state, ownership and structure with you. S corporation status requires a separate tax election by eligible owners.",
+  "icon": "company"
+ },
+ "17a": {
+  "subtitle": "Employer Identification Number for owners with an SSN",
+  "description": "Application for a federal Employer Identification Number for a new business whose responsible party has a Social Security number. We collect the entity details, complete the application and send you the assigned number and confirmation.",
+  "icon": "idcard"
+ },
+ "17b": {
+  "subtitle": "Employer Identification Number for owners without an SSN or ITIN",
+  "description": "Application for a federal Employer Identification Number where the responsible party has neither a Social Security number nor an ITIN. We prepare Form SS-4, submit it through the channel available to such applicants and follow up on the assigned number.",
+  "icon": "idcard"
+ },
+ "17d": {
+  "subtitle": "Assistance opening a business bank account",
+  "description": "Help preparing for and opening a business bank account. We organize formation documents, your EIN confirmation and ownership details. Account approval and requirements are decided by the bank.",
+  "icon": "bank"
+ },
+ "17e": {
+  "subtitle": "Preparation of a bank letter",
+  "description": "Preparation of a letter for banking purposes, such as supporting an account application or confirming business details. Tell us what your bank has asked for so we can confirm that we can provide it.",
+  "icon": "letter"
+ },
+ "17f": {
+  "subtitle": "Governing document for a new company",
+  "description": "Preparation of an operating agreement for a new business setting out ownership, contributions, management, profit sharing and what happens when owners change. Review the draft carefully, with independent legal advice where needed, before signing.",
+  "icon": "contract"
+ },
+ "17g": {
+  "subtitle": "Protective agreement between parties",
+  "description": "An indemnification agreement and covenant not to sue, used to allocate responsibility and limit certain claims between parties. Contact us to discuss the circumstances, scope and fee.",
+  "icon": "shield"
+ },
+ "17h": {
+  "subtitle": "Changes to partners or ownership",
+  "description": "Handling of a change in company partnership or ownership, such as adding or removing a partner or changing ownership shares. We identify the agreement amendments and filings involved and confirm the steps before work starts.",
+  "icon": "people"
+ },
+ "17i": {
+  "subtitle": "Club membership",
+  "description": "Membership in the General Council Club. Contact us for current membership benefits, term and conditions before you enroll.",
+  "icon": "seal"
+ },
+ "18": {
+  "subtitle": "Monthly merchant account service",
+  "description": "Ongoing monthly service for your merchant payment account. Contact us to confirm what is included, expected processing volume and any processor charges before subscribing. Payment processors set their own approval rules and fees.",
+  "icon": "card"
+ },
+ "18a": {
+  "subtitle": "Application support for accepting payments",
+  "description": "Assistance applying for a merchant account so your business can accept card payments. We help gather business and banking information and complete the application. Approval is decided by the payment processor.",
+  "icon": "card"
+ },
+ "18b": {
+  "subtitle": "Connect payments to your website",
+  "description": "Integration of your merchant payment account with your website, including connecting the processor's payment tools and testing the checkout flow. Tell us your website platform and processor so we can confirm compatibility.",
+  "icon": "code"
+ },
+ "19": {
+  "subtitle": "State annual report filing",
+  "description": "Preparation and filing of your business annual report to keep the company's public record current. We confirm officers, members, addresses and registered agent details. State filing fees and due dates depend on where the business is registered.",
+  "icon": "calendar"
+ },
+ "25": {
+  "subtitle": "Guidance on Form W-4 withholding",
+  "description": "Help completing Form W-4 so that federal income tax withholding better reflects your circumstances, or helping your employees understand the form. Contact us for pricing.",
+  "icon": "taxform"
+ },
+ "26": {
+  "subtitle": "Yearly address service for IRS mail",
+  "description": "A yearly address service for receiving IRS communications about your business. Contact us to confirm eligibility, how mail is forwarded to you and the current fee.",
+  "icon": "mail"
+ },
+ "27": {
+  "subtitle": "Yearly managed hosting",
+  "description": "Managed hosting for your business website for one year, covering the hosting environment and its routine administration. Contact us to confirm capacity, backups and support hours for your site.",
+  "icon": "server"
+ },
+ "27a": {
+  "subtitle": "Yearly domain name registration",
+  "description": "Purchase or renewal of a domain name for one year. Send your preferred names and alternatives; availability is determined at the time of registration.",
+  "icon": "globe"
+ },
+ "27b": {
+  "subtitle": "Business domain and email setup",
+  "description": "Setup and configuration of your domain name and a business email account, including the domain records needed to send and receive mail. Tell us your preferred email provider and addresses.",
+  "icon": "mail"
+ },
+ "27c": {
+  "subtitle": "Yearly website software fee",
+  "description": "Yearly fee for the software behind your website, including the operating system, server software, theme and plug-ins. We confirm the components covered for your site.",
+  "icon": "code"
+ },
+ "27d": {
+  "subtitle": "Yearly website server fee",
+  "description": "Yearly fee for the server capacity that runs your website. We confirm the specification suited to your expected traffic and storage needs.",
+  "icon": "server"
+ },
+ "28": {
+  "subtitle": "Static web pages, priced per page",
+  "description": "Design and development of static web pages for your business, priced per page. Provide your text, images and brand preferences, and we agree on the page list before development starts.",
+  "icon": "browser"
+ },
+ "29": {
+  "subtitle": "Static app screens, priced per page",
+  "description": "Development of static mobile app pages, priced per page. Share the screens you need, your target devices and brand assets so we can confirm the scope before starting.",
+  "icon": "mobile"
+ },
+ "30": {
+  "subtitle": "Yearly digital mailbox address",
+  "description": "A yearly digital mailbox address that lets you view and manage business mail remotely. Contact us for available locations, handling terms and the current fee.",
+  "icon": "mail"
+ },
+ "30a": {
+  "subtitle": "One-time mailbox setup",
+  "description": "One-time setup of your digital mailbox, including account configuration and delivery preferences. Identity verification may be required by the mailbox provider.",
+  "icon": "mail"
+ },
+ "31": {
+  "subtitle": "Attorney fee for an H-1B petition",
+  "description": "Attorney fee for an H-1B specialty occupation filing. The attorney reviews eligibility, lists the supporting documents and prepares the filing. Confirm in writing what the fee includes, including any government filing fees, before work begins. Approval decisions rest with the government and cannot be guaranteed.",
+  "icon": "passport"
+ },
+ "31a": {
+  "subtitle": "Attorney fee for an H-4 dependent application",
+  "description": "Attorney fee for an H-4 application for the spouse or child of an H-1B worker. The attorney reviews eligibility, lists the supporting documents and prepares the filing. Confirm in writing what the fee includes, including any government filing fees, before work begins. Approval decisions rest with the government and cannot be guaranteed.",
+  "icon": "passport"
+ },
+ "32": {
+  "subtitle": "Attorney fee for an L-1 petition",
+  "description": "Attorney fee for an L-1 intracompany transfer filing. The attorney reviews eligibility, lists the supporting documents and prepares the filing. Confirm in writing what the fee includes, including any government filing fees, before work begins. Approval decisions rest with the government and cannot be guaranteed.",
+  "icon": "passport"
+ },
+ "32a": {
+  "subtitle": "Attorney fee for an L-2 dependent application",
+  "description": "Attorney fee for an L-2 application for the spouse or child of an L-1 worker. The attorney reviews eligibility, lists the supporting documents and prepares the filing. Confirm in writing what the fee includes, including any government filing fees, before work begins. Approval decisions rest with the government and cannot be guaranteed.",
+  "icon": "passport"
+ },
+ "33": {
+  "subtitle": "Attorney fee for permanent residence",
+  "description": "Attorney fee for a green card (permanent residence) filing. The attorney reviews eligibility, lists the supporting documents and prepares the filing. Confirm in writing what the fee includes, including any government filing fees, before work begins. Approval decisions rest with the government and cannot be guaranteed.",
+  "icon": "passport"
+ },
+ "34": {
+  "subtitle": "Attorney fee for naturalization",
+  "description": "Attorney fee for a US citizenship application. The attorney reviews eligibility, lists the supporting documents and prepares the filing. Confirm in writing what the fee includes, including any government filing fees, before work begins. Approval decisions rest with the government and cannot be guaranteed.",
+  "icon": "flag"
+ },
+ "35": {
+  "subtitle": "Written terms for hiring employees",
+  "description": "Preparation of an employment agreement covering role, compensation, benefits, confidentiality and termination terms. State law affects what may be included, so tell us where the employee will work. Contact us for pricing.",
+  "icon": "contract"
+ },
+ "36": {
+  "subtitle": "Written terms for contractors",
+  "description": "Preparation of an independent contractor agreement setting out scope, payment, ownership of work and termination. A contract alone does not decide worker classification, so describe the working arrangement to us. Contact us for pricing.",
+  "icon": "contract"
+ },
+ "37": {
+  "subtitle": "Workplace conduct policy",
+  "description": "Preparation of a sexual harassment prevention policy for your workplace, including expected conduct and how concerns are reported and handled. Requirements differ by state. Contact us for pricing.",
+  "icon": "shield"
+ },
+ "38": {
+  "subtitle": "Employee handbook content",
+  "description": "Preparation of employee benefit descriptions and workplace policies so your team has clear written guidance on leave, conduct and benefits. Contact us for pricing and scope.",
+  "icon": "people"
+ },
+ "39": {
+  "subtitle": "Retainer for ongoing legal matters",
+  "description": "An attorney retainer for ongoing legal matters. The retainer amount, covered work and billing terms are set out in a written engagement agreement. Contact us for pricing.",
+  "icon": "scales"
+ },
+ "40": {
+  "subtitle": "One-hour units of paralegal time",
+  "description": "Consultation with a paralegal on document preparation and procedural questions, billed per hour. A paralegal does not give legal advice; matters needing advice are referred to an attorney.",
+  "icon": "scales"
+ },
+ "41": {
+  "subtitle": "One-hour units of attorney advice",
+  "description": "Legal consultation with an attorney, billed per hour. Summarize your matter and share relevant documents in advance. Engagement terms are confirmed before the consultation.",
+  "icon": "scales"
+ },
+ "42": {
+  "subtitle": "Hourly advice from a senior attorney",
+  "description": "Legal consultation with a senior attorney for more complex matters, billed per hour. Contact us for the current rate and availability.",
+  "icon": "scales"
+ },
+ "43": {
+  "subtitle": "Onsite support, billed per hour",
+  "description": "Services of an IT engineer for setup, troubleshooting and maintenance at your premises. Billed per hour. Describe the systems involved and the outcome you need so we can agree on the work and schedule. Travel arrangements are confirmed in advance.",
+  "icon": "wrench"
+ },
+ "43a": {
+  "subtitle": "Remote support, billed per hour",
+  "description": "Services of an IT engineer for setup, troubleshooting and maintenance over a remote connection. Billed per hour. Describe the systems involved and the outcome you need so we can agree on the work and schedule. You approve remote access before each session.",
+  "icon": "laptop"
+ },
+ "44": {
+  "subtitle": "Onsite support, billed per hour",
+  "description": "Services of an senior IT engineer for complex troubleshooting, upgrades and infrastructure work at your premises. Billed per hour. Describe the systems involved and the outcome you need so we can agree on the work and schedule. Travel arrangements are confirmed in advance.",
+  "icon": "wrench"
+ },
+ "44a": {
+  "subtitle": "Remote support, billed per hour",
+  "description": "Services of an senior IT engineer for complex troubleshooting, upgrades and infrastructure work delivered remotely. Billed per hour. Describe the systems involved and the outcome you need so we can agree on the work and schedule. You approve remote access before each session.",
+  "icon": "laptop"
+ },
+ "45": {
+  "subtitle": "Onsite support, billed per hour",
+  "description": "Services of an IT solution architect for designing solutions that fit your requirements, systems and budget, working at your premises. Billed per hour. Describe the systems involved and the outcome you need so we can agree on the work and schedule. Travel arrangements are confirmed in advance.",
+  "icon": "blueprint"
+ },
+ "45a": {
+  "subtitle": "Remote support, billed per hour",
+  "description": "Services of an IT solution architect for designing solutions that fit your requirements, systems and budget, working remotely. Billed per hour. Describe the systems involved and the outcome you need so we can agree on the work and schedule. You approve remote access before each session.",
+  "icon": "blueprint"
+ },
+ "46": {
+  "subtitle": "Onsite support, billed per hour",
+  "description": "Services of an IT enterprise architect for organization-wide technology strategy and architecture, working at your premises. Billed per hour. Describe the systems involved and the outcome you need so we can agree on the work and schedule. Travel arrangements are confirmed in advance.",
+  "icon": "network"
+ },
+ "46a": {
+  "subtitle": "Remote support, billed per hour",
+  "description": "Services of an IT enterprise architect for organization-wide technology strategy and architecture, working remotely. Billed per hour. Describe the systems involved and the outcome you need so we can agree on the work and schedule. You approve remote access before each session.",
+  "icon": "network"
+ },
+ "47": {
+  "subtitle": "Setup service with free software",
+  "description": "Setup of a timesheet management system for recording and reviewing the hours your team works. The setup fee covers configuration and the software itself is listed as free. Hosting, customization and ongoing support are confirmed separately.",
+  "icon": "clock"
+ },
+ "48": {
+  "subtitle": "Setup service with free software",
+  "description": "Setup of an employee management system for staff records, organization structure, training, goals and performance. The setup fee covers configuration and the software itself is listed as free. Hosting, customization and ongoing support are confirmed separately.",
+  "icon": "people"
+ },
+ "49": {
+  "subtitle": "Setup service with free software",
+  "description": "Setup of an HR management system for recruitment, calendars, assets, events and meetings. The setup fee covers configuration and the software itself is listed as free. Hosting, customization and ongoing support are confirmed separately.",
+  "icon": "calendar"
+ },
+ "50": {
+  "subtitle": "Setup service with free software",
+  "description": "Setup of a project management system for quotations, estimates, clients, invoices, subscriptions, expenses, projects, tasks, tickets, meetings and messages. The setup fee covers configuration and the software itself is listed as free. Hosting, customization and ongoing support are confirmed separately.",
+  "icon": "kanban"
+ },
+ "51": {
+  "subtitle": "Setup service with free software",
+  "description": "Setup of a document management system for organizing, storing and finding business documents. The setup fee covers configuration and the software itself is listed as free. Hosting, customization and ongoing support are confirmed separately.",
+  "icon": "folder"
+ },
+ "52": {
+  "subtitle": "Setup service with free software",
+  "description": "Setup of a learning management system for delivering courses and tracking learning progress. The setup fee covers configuration and the software itself is listed as free. Hosting, customization and ongoing support are confirmed separately.",
+  "icon": "book"
+ }
+}

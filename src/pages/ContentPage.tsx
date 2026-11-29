@@ -1,28 +1,29 @@
 import { Box, Container, Typography } from '@mui/material';
-import about from '../content/about.json';
-import bookkeeping from '../content/book-keeping-services.json';
-import myTerms from '../content/my-safari-tax-terms-of-use.json';
-import serviceTerms from '../content/mysafaritax-terms-of-service.json';
-import payroll from '../content/payroll-processing-services.json';
-import privacy from '../content/privacy.json';
-import quality from '../content/quality-and-security.json';
-import useTerms from '../content/safari-tax-llc-terms-of-use.json';
+import { use } from 'react';
 import { PageHeader } from '../components/Common';
+import { Link } from '../components/Link';
 import type { ContentSlug } from '../lib/routes';
 
-interface Block { type: string; level?: number; text?: string; items?: string[] }
+interface Block {
+  type: string;
+  level?: number;
+  text?: string;
+  items?: string[];
+  links?: { label: string; href: string; note: string }[];
+}
 interface Page { title: string; sourceModified: string; blocks: Block[] }
 
-const pages: Record<ContentSlug, Page> = {
-  about,
-  'quality-and-security': quality,
-  'payroll-processing-services': payroll,
-  'book-keeping-services': bookkeeping,
-  privacy,
-  'safari-tax-llc-terms-of-use': useTerms,
-  'my-safari-tax-terms-of-use': myTerms,
-  'mysafaritax-terms-of-service': serviceTerms,
-};
+// Each page's text is a separate download, so phones fetch only the page being read.
+const files = import.meta.glob<Page>(['../content/*.json', '!../content/service*.json', '!../content/site.json'], { import: 'default' });
+const requests = new Map<ContentSlug, Promise<Page>>();
+function load(slug: ContentSlug) {
+  let request = requests.get(slug);
+  if (!request) {
+    request = files[`../content/${slug}.json`]();
+    requests.set(slug, request);
+  }
+  return request;
+}
 
 /** Text is rendered as React text nodes only; no HTML is injected. */
 function ContentBlock({ block }: { block: Block }) {
@@ -37,11 +38,23 @@ function ContentBlock({ block }: { block: Block }) {
       </Box>
     );
   }
+  if (block.type === 'links') {
+    return (
+      <Box sx={{ display: 'grid', gap: 1.5, mb: 2 }}>
+        {block.links?.map((link) => (
+          <Box component={Link} key={link.href} href={link.href} sx={{ display: 'block', p: 2, bgcolor: 'white', border: '1px solid #e3e8f0', borderRadius: 1.5, color: 'inherit', textDecoration: 'none' }}>
+            <Typography sx={{ fontWeight: 700, color: 'secondary.main' }}>{link.label} →</Typography>
+            <Typography variant="body2" color="text.secondary">{link.note}</Typography>
+          </Box>
+        ))}
+      </Box>
+    );
+  }
   return <Typography sx={{ mb: 2 }}>{block.text}</Typography>;
 }
 
 export function ContentPage({ slug }: { slug: ContentSlug }) {
-  const page = pages[slug];
+  const page = use(load(slug));
   return (
     <>
       <PageHeader title={page.title} />
