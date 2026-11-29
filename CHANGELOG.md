@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.1.0 — Header and footer
+
+- Header and footer now match the USLargestSalvageNetwork.com design: gold brand mark,
+  gold Contact Us button, expanding mobile menu, and a footer with service discovery,
+  disclaimer and legal links.
+- The footer lists all 77 services in two collapsible groups.
+
 ## v1.0.0 — React front end
 
 - Added home, services catalog (77 services), service detail, payroll, bookkeeping, about,
