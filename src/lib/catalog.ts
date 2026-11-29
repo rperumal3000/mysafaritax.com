@@ -9,13 +9,15 @@ export interface Service {
   priceUsd: number | null;
   unit: string | null;
   description: string;
+  subtitle?: string;
+  icon?: string;
 }
 
 export function filterServices(services: Service[], query: string, category: Category | 'all'): Service[] {
   const words = query.toLowerCase().split(/\s+/).filter(Boolean);
   return services.filter((service) => {
     if (category !== 'all' && service.category !== category) return false;
-    const text = `${service.name} ${service.description}`.toLowerCase();
+    const text = `${service.name} ${service.subtitle ?? ''} ${service.description}`.toLowerCase();
     return words.every((word) => text.includes(word));
   });
 }

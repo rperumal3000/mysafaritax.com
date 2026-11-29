@@ -2,18 +2,31 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import { filterServices, formatPrice, requestLink, type Service } from '../src/lib/catalog.ts';
-import { exploreNav, legalNav, mainNav } from '../src/lib/nav.ts';
-import { accountPaths, contentSlugs, resolveRoute } from '../src/lib/routes.ts';
+import { icons } from '../src/lib/icons.ts';
+import { legalNav, mainNav } from '../src/lib/nav.ts';
+import { accountPaths, contentSlugs, resolveRoute, sectionIds } from '../src/lib/routes.ts';
 import { contentTitles } from '../src/lib/titles.ts';
 
-const read = (path: string) => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'));
+const text = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const read = (path: string) => JSON.parse(text(path));
 const services: Service[] = read('src/content/services.json');
+const details: Record<string, { subtitle: string; description: string; icon: string }> = read('src/content/service-details.json');
 
 test('catalog has 77 unique services in two categories', () => {
   assert.equal(services.length, 77);
   assert.equal(new Set(services.map((s) => s.slug)).size, 77);
   assert.equal(filterServices(services, '', 'individual').length, 17);
   assert.equal(filterServices(services, '', 'business').length, 60);
+});
+
+test('every service has a subtitle, detailed description and icon', () => {
+  assert.deepEqual(Object.keys(details).sort(), services.map((s) => s.code).sort());
+  for (const [code, item] of Object.entries(details)) {
+    assert.ok(item.subtitle.length > 10, `${code} subtitle`);
+    assert.ok(item.description.length >= 100, `${code} description`);
+    assert.ok(icons[item.icon], `${code} icon ${item.icon}`);
+  }
+  assert.equal(new Set(Object.values(details).map((d) => d.description)).size, 77);
 });
 
 test('unconfirmed prices are withheld', () => {
@@ -33,7 +46,13 @@ test('price and search helpers', () => {
 
 test('old WordPress URLs resolve', () => {
   assert.deepEqual(resolveRoute('/'), { page: 'home' });
-  assert.deepEqual(resolveRoute('/shop/'), { page: 'services' });
+  assert.deepEqual(resolveRoute('/shop/'), { page: 'shop' });
+  assert.deepEqual(resolveRoute('/services/'), { page: 'shop' });
+  assert.deepEqual(resolveRoute('/about/'), { page: 'home', section: 'about' });
+  assert.deepEqual(resolveRoute('/our-team/'), { page: 'home', section: 'team' });
+  assert.deepEqual(resolveRoute('/payroll-processing-services/'), { page: 'home', section: 'payroll' });
+  assert.deepEqual(resolveRoute('/book-keeping-services/'), { page: 'home', section: 'bookkeeping' });
+  assert.deepEqual(resolveRoute('/contact/'), { page: 'home', section: 'contact' });
   for (const slug of contentSlugs) {
     assert.deepEqual(resolveRoute(`/${slug}/`), { page: 'content', slug });
     assert.ok(existsSync(new URL(`../src/content/${slug}.json`, import.meta.url)));
@@ -41,8 +60,9 @@ test('old WordPress URLs resolve', () => {
   }
   for (const path of accountPaths) assert.equal(resolveRoute(`/${path}/`).page, 'account');
   assert.equal(resolveRoute('/account/orders/').page, 'account');
-  for (const s of services) assert.deepEqual(resolveRoute(`/product/${s.slug}/`), { page: 'service', slug: s.slug });
+  for (const s of services) assert.deepEqual(resolveRoute(`/product/${s.slug}/`), { page: 'shop', service: s.slug });
   assert.equal(resolveRoute('/nope').page, 'not-found');
+  assert.equal(resolveRoute('/constructor').page, 'not-found');
   assert.equal(resolveRoute('/about/extra').page, 'not-found');
 });
 
@@ -50,11 +70,15 @@ test('content titles match content files', () => {
   for (const slug of contentSlugs) assert.equal(contentTitles[slug], read(`src/content/${slug}.json`).title);
 });
 
-test('header and footer links open real pages', () => {
-  for (const [label, href] of [...mainNav, ...exploreNav, ...legalNav]) {
-    assert.notEqual(resolveRoute(href).page, 'not-found', `${label} ${href}`);
+test('menu and footer links open real pages and sections', () => {
+  const home = text('src/pages/HomePage.tsx');
+  for (const [label, href] of [...mainNav, ...legalNav]) {
+    const [path, hash] = href.split('#');
+    assert.notEqual(resolveRoute(path).page, 'not-found', `${label} ${href}`);
+    if (hash) assert.ok((sectionIds as readonly string[]).includes(hash), hash);
   }
-  assert.deepEqual(mainNav.at(-1), ['Contact Us', '/contact/']);
+  for (const id of sectionIds) assert.ok(home.includes(`<Section id="${id}"`), id);
+  assert.deepEqual(mainNav.at(-1), ['Contact Us', '/#contact']);
 });
 
 test('Cloudflare serves deep links from the single-page app', () => {

@@ -13,25 +13,18 @@
    "New Jersey": "180 Talmadge Rd Ste 670, Edison, NJ 08817-2860"
   }
  },
- "heroSlides": [
-  "Affordable price to File your Tax Returns",
-  "We file Quality Tax Return not Quantity Tax Return",
-  "Plan Your Taxes before Taxes Plan Your Penalty",
-  "One Stop Destination for all Tax Consultation",
-  "Revolutionize the Classical way of Filing your Tax Return"
- ],
  "team": [
   {
    "name": "Sri",
-   "role": "President and QuickBooks Advanced ProAdvisor, Harvard University, USA."
+   "role": "President and QuickBooks Advanced ProAdvisor"
   },
   {
    "name": "Diana",
-   "role": "Vice President and QuickBooks Advanced ProAdvisor, Harvard University, USA."
+   "role": "Vice President and QuickBooks Advanced ProAdvisor"
   },
   {
    "name": "Jay",
-   "role": "Director and QuickBooks Advanced ProAdvisor, Harvard University, USA."
+   "role": "Director and QuickBooks Advanced ProAdvisor"
   }
  ]
 }

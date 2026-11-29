@@ -1,9 +1,6 @@
 import { Box, Container, Typography } from '@mui/material';
-import about from '../content/about.json';
-import bookkeeping from '../content/book-keeping-services.json';
 import myTerms from '../content/my-safari-tax-terms-of-use.json';
 import serviceTerms from '../content/mysafaritax-terms-of-service.json';
-import payroll from '../content/payroll-processing-services.json';
 import privacy from '../content/privacy.json';
 import quality from '../content/quality-and-security.json';
 import useTerms from '../content/safari-tax-llc-terms-of-use.json';
@@ -14,10 +11,7 @@ interface Block { type: string; level?: number; text?: string; items?: string[] 
 interface Page { title: string; sourceModified: string; blocks: Block[] }
 
 const pages: Record<ContentSlug, Page> = {
-  about,
   'quality-and-security': quality,
-  'payroll-processing-services': payroll,
-  'book-keeping-services': bookkeeping,
   privacy,
   'safari-tax-llc-terms-of-use': useTerms,
   'my-safari-tax-terms-of-use': myTerms,

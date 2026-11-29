@@ -2,7 +2,7 @@
 
 Public website for `mysafaritax.com`, replacing the WordPress site.
 
-**Version:** v1.1.0  
+**Version:** v1.2.0  
 **Status:** Public pages only. Accounts and checkout are not yet available.
 
 ## Architecture
@@ -19,11 +19,29 @@ Public website for `mysafaritax.com`, replacing the WordPress site.
 | `src/pages/`, `src/components/` | Screens and shared layout |
 | `public/_redirects`, `public/_headers` | Old URL redirects and security headers |
 
+## Site structure
+
+| URL | Screen |
+|---|---|
+| `/` | Single page: about, solutions, bookkeeping, payroll, quality and security, team, contact |
+| `/shop/` | All 77 services with icon, title, subtitle, description and price |
+| `/quality-and-security/` and the legal URLs | Original policy and terms text |
+
+Old URLs keep working: former page URLs scroll to their section, and `/product/<slug>/`
+opens the Shop at that service.
+
+Service subtitles, descriptions and icon names are in `src/content/service-details.json`.
+Icons are text characters drawn with device fonts (`src/lib/icons.ts`), as in the USLN shop.
+
+## Mobile first
+
+Customers are mobile users, so page load speed and phone layout are priority 1. Check both
+on a phone-sized screen before every release, and keep new code out of the first load.
+
 ## Header and footer
 
-The header and footer follow the design of the USLargestSalvageNetwork.com home page
-(`src/components/Header.tsx`, `Footer.tsx` and `Brand.tsx`), with MySafariTax branding
-and content. The footer disclaimer is new wording and needs owner review.
+Both follow the design of the USLargestSalvageNetwork.com home page, with MySafariTax
+branding and content.
 
 ## Development
 
@@ -49,4 +67,5 @@ password hashes, credentials or tokens.
 - [ ] Review legal pages (dated 2018) and the tax-calculator and audit-representation claims
 - [ ] Verify team credentials, IRS authorization statements and the "Safari Inc." wording
 - [ ] Add logo and images from the WordPress uploads backup
+- [ ] Owner review of the rewritten page text, service descriptions and footer disclaimer
 - [ ] Import current data from a fresh backup at cutover

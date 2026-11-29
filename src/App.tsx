@@ -1,45 +1,69 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { Layout } from './components/Layout';
+import { NAVIGATED } from './components/Link';
 import { catalog } from './data';
 import { contentTitles } from './lib/titles';
 import { resolveRoute, type Route } from './lib/routes';
 import { HomePage } from './pages/HomePage';
-import { AccountPage, ContactPage, NotFoundPage, TeamPage } from './pages/OtherPages';
-import { ServicePage } from './pages/ServicePage';
-import { ServicesPage } from './pages/ServicesPage';
+import { AccountPage, NotFoundPage } from './pages/NoticePages';
 
-// Long legal text loads only when a content page is opened.
+// The Shop and long legal text load only when opened, keeping the first screen light.
+const loadShop = () => import('./pages/ShopPage').then((m) => ({ default: m.ShopPage }));
+const ShopPage = lazy(loadShop);
 const ContentPage = lazy(() => import('./pages/ContentPage').then((m) => ({ default: m.ContentPage })));
 
-function view(route: Route) {
+function view(route: Route, hash: string, visit: number) {
   switch (route.page) {
     case 'home': return { title: 'Tax, Bookkeeping and Payroll Services', element: <HomePage /> };
-    case 'services': return { title: 'Services', element: <ServicesPage /> };
-    case 'team': return { title: 'Our Team', element: <TeamPage /> };
-    case 'contact': return { title: 'Contact', element: <ContactPage /> };
     case 'account': return { title: 'Online accounts', element: <AccountPage /> };
     case 'content': return { title: contentTitles[route.slug], element: <ContentPage slug={route.slug} /> };
-    case 'service': {
-      const service = catalog.find((item) => item.slug === route.slug);
-      if (service) return { title: service.name, element: <ServicePage key={service.slug} service={service} /> };
-      break;
+    case 'shop': {
+      const service = catalog.find((item) => item.slug === route.service);
+      if (route.service && !service) break;
+      // A new visit resets the filters so that the linked service or category is shown.
+      return { title: service?.name ?? 'Shop', element: <ShopPage key={visit} selected={service?.slug} hash={hash} /> };
     }
   }
   return { title: 'Page not found', element: <NotFoundPage /> };
 }
 
-export function App() {
-  const [path, setPath] = useState(window.location.pathname);
+const readLocation = (visit: number, pushed: boolean) => ({ path: window.location.pathname, hash: window.location.hash, visit, pushed });
+
+/** Scrolls to the linked section or service once its page has loaded; otherwise new pages start at the top. */
+function ScrollToTarget({ location }: { location: ReturnType<typeof readLocation> }) {
   useEffect(() => {
-    const update = () => setPath(window.location.pathname);
-    window.addEventListener('popstate', update);
-    return () => window.removeEventListener('popstate', update);
+    const route = resolveRoute(location.path);
+    const id = location.hash.slice(1)
+      || (route.page === 'home' ? route.section : route.page === 'shop' ? route.service : undefined);
+    const target = id ? document.getElementById(id) : null;
+    if (target) target.scrollIntoView({ behavior: 'instant' });
+    else if (location.pushed) window.scrollTo(0, 0);
+  }, [location]);
+  return null;
+}
+
+export function App() {
+  const [location, setLocation] = useState(() => readLocation(0, false));
+  useEffect(() => {
+    const pushed = () => setLocation((last) => readLocation(last.visit + 1, true));
+    const popped = () => setLocation((last) => readLocation(last.visit + 1, false));
+    window.addEventListener(NAVIGATED, pushed);
+    window.addEventListener('popstate', popped);
+    return () => {
+      window.removeEventListener(NAVIGATED, pushed);
+      window.removeEventListener('popstate', popped);
+    };
   }, []);
-  const { title, element } = view(resolveRoute(path));
+  const route = resolveRoute(location.path);
+  const { title, element } = view(route, location.hash, location.visit);
   useEffect(() => { document.title = `${title} | MySafariTax`; }, [title]);
+
   return (
-    <Layout path={path}>
-      <Suspense fallback={<p role="status" style={{ padding: 24 }}>Loading…</p>}>{element}</Suspense>
+    <Layout path={location.path}>
+      <Suspense fallback={<p role="status" style={{ padding: 24, minHeight: '100vh' }}>Loading…</p>}>
+        {element}
+        <ScrollToTarget location={location} />
+      </Suspense>
     </Layout>
   );
 }

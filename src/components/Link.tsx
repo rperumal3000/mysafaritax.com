@@ -1,9 +1,11 @@
 import { forwardRef, type AnchorHTMLAttributes, type MouseEvent } from 'react';
 
+/** Fired after in-app navigation; back and forward use the browser's popstate. */
+export const NAVIGATED = 'app:navigated';
+
 export function navigate(to: string) {
   window.history.pushState(null, '', to);
-  window.dispatchEvent(new PopStateEvent('popstate'));
-  window.scrollTo(0, 0);
+  window.dispatchEvent(new CustomEvent(NAVIGATED));
 }
 
 /** Internal link: real anchor, client-side navigation for plain clicks. */

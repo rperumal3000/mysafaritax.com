@@ -22,6 +22,11 @@ export const theme = createTheme({
     text: { primary: '#121826', secondary: '#566074' },
   },
   shape: { borderRadius: 10 },
+  components: {
+    // 44px touch targets for phones.
+    MuiButton: { styleOverrides: { root: { minHeight: 44 } } },
+    MuiTab: { styleOverrides: { root: { minHeight: 48 } } },
+  },
   typography: {
     fontFamily: '"Manrope", system-ui, sans-serif',
     h1: { ...serif, fontSize: 'clamp(2.25rem, 5vw, 3.75rem)', lineHeight: 1.1 },
