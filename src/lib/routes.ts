@@ -1,3 +1,7 @@
+import { sectionIds, type SectionId } from './sections.ts';
+
+export { sectionIds, type SectionId };
+
 export const contentSlugs = [
   'legal',
   'privacy',
@@ -10,10 +14,6 @@ export const contentSlugs = [
   'mysafaritax-terms-of-service',
 ] as const;
 export type ContentSlug = (typeof contentSlugs)[number];
-
-/** Sections of the single-page home screen, in page order. */
-export const sectionIds = ['about', 'solutions', 'bookkeeping', 'payroll', 'quality', 'team', 'contact'] as const;
-export type SectionId = (typeof sectionIds)[number];
 
 /** Old WordPress page URLs that are now sections of the home page. */
 const sectionPaths: Record<string, SectionId> = {

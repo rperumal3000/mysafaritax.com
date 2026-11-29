@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.3.0 — Numbered sections, contact line and footer lists
+
+- Renamed Quality & Security to Our Standards.
+- Home sections are numbered 01–07, with a numbered section index at the top.
+- The full standards policy now expands on the home page.
+- Added a contact line under the header with address, phone, email and accepted cards.
+- Added the USLN-style footer explore links and collapsible service and policy lists.
+
 ## v1.2.0 — Single-page site and Shop
 
 - The home page is now one page with sections; menu links scroll to them.

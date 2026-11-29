@@ -3,7 +3,8 @@ import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import { filterServices, formatPrice, requestLink, type Service } from '../src/lib/catalog.ts';
 import { icons } from '../src/lib/icons.ts';
-import { legalNav, mainNav } from '../src/lib/nav.ts';
+import { discoveryNav, legalNav, mainNav, policyNav } from '../src/lib/nav.ts';
+import { homeSections } from '../src/lib/sections.ts';
 import { accountPaths, contentSlugs, resolveRoute, sectionIds } from '../src/lib/routes.ts';
 import { contentTitles } from '../src/lib/titles.ts';
 
@@ -72,10 +73,10 @@ test('content titles match content files', () => {
 
 test('menu and footer links open real pages and sections', () => {
   const home = text('src/pages/HomePage.tsx');
-  for (const [label, href] of [...mainNav, ...legalNav]) {
+  for (const [label, href] of [...mainNav, ...legalNav, ...discoveryNav, ...policyNav]) {
     const [path, hash] = href.split('#');
     assert.notEqual(resolveRoute(path).page, 'not-found', `${label} ${href}`);
-    if (hash) assert.ok((sectionIds as readonly string[]).includes(hash), hash);
+    if (hash && resolveRoute(path).page === 'home') assert.ok((sectionIds as readonly string[]).includes(hash), hash);
   }
   for (const id of sectionIds) assert.ok(home.includes(`<Section id="${id}"`), id);
   assert.deepEqual(mainNav.at(-1), ['Contact Us', '/#contact']);
@@ -86,6 +87,15 @@ test('footer has the legal links and every legal page link opens', () => {
   const links = read('src/content/legal.json').blocks.flatMap((block: { links?: { href: string }[] }) => block.links ?? []);
   assert.equal(links.length, 8);
   for (const { href } of links) assert.equal(resolveRoute(href).page, 'content', href);
+});
+
+test('sections are numbered in page order and the policy expands in place', () => {
+  assert.deepEqual(homeSections.map((s) => s.number), ['01', '02', '03', '04', '05', '06', '07']);
+  const home = text('src/pages/HomePage.tsx');
+  const order = homeSections.map((s) => home.indexOf(`<Section id="${s.id}"`));
+  assert.deepEqual(order, [...order].sort((a, b) => a - b));
+  assert.ok(home.includes('<InlinePolicy />'));
+  assert.ok(!home.includes('href="/quality-and-security/"'));
 });
 
 test('Cloudflare serves deep links from the single-page app', () => {

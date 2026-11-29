@@ -1,8 +1,10 @@
 import { Box, Button, Container, Stack, Typography } from '@mui/material';
 import { Grid, InfoCard, Section } from '../components/Common';
+import { InlinePolicy } from '../components/InlinePolicy';
 import { Link } from '../components/Link';
 import { catalog, contact, team, telLink, whatsappLink } from '../data';
 import { formatPrice, requestLink } from '../lib/catalog';
+import { homeSections } from '../lib/sections';
 import { goldLight, navy } from '../theme';
 
 const goldButton = { bgcolor: goldLight, color: navy, '&:hover': { bgcolor: '#f2dfb8' } };
@@ -48,7 +50,8 @@ export function HomePage() {
   return (
     <>
       <Box sx={{ bgcolor: navy, color: 'white', py: { xs: 8, md: 12 } }}>
-        <Container maxWidth="lg">
+        <Container maxWidth="lg" sx={{ display: 'grid', gap: 5, alignItems: 'center', gridTemplateColumns: { xs: 'minmax(0, 1fr)', md: 'minmax(0, 1.15fr) minmax(0, 1fr)' } }}>
+          <div>
           <Typography sx={{ color: goldLight, fontSize: 12, fontWeight: 800, letterSpacing: '.15em', textTransform: 'uppercase', mb: 2 }}>
             Tax · Bookkeeping · Payroll
           </Typography>
@@ -60,10 +63,36 @@ export function HomePage() {
             <Button component={Link} href="/shop/" variant="contained" size="large" sx={goldButton}>Shop services</Button>
             <Button component={Link} href="/#contact" variant="outlined" size="large" sx={{ color: 'white', borderColor: 'white' }}>Talk to a specialist</Button>
           </Stack>
+          </div>
+          <Box
+            component="nav"
+            aria-label="Page sections"
+            sx={{
+              display: 'grid', gap: '10px', p: { xs: 2, sm: 2.5 }, borderRadius: '20px', background: 'linear-gradient(145deg, #0b1020, #1a2545)',
+              border: '1px solid #ffffff18', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+            }}
+          >
+            {homeSections.map((section) => (
+              <Box
+                component={Link}
+                key={section.id}
+                href={`/#${section.id}`}
+                sx={{
+                  display: 'flex', alignItems: 'center', gap: { xs: '6px', sm: '14px' }, minHeight: 48, px: { xs: '8px', sm: '14px' }, borderRadius: '12px', fontSize: { xs: 12, sm: 13 }, fontWeight: 700,
+                  bgcolor: '#ffffff0a', border: '1px solid #ffffff18', color: '#e4e8f1', textDecoration: 'none',
+                  '&:hover': { bgcolor: '#ffffff16', borderColor: '#e8cf9d66' }, '&:focus-visible': { outline: `2px solid ${goldLight}`, outlineOffset: 2 },
+                }}
+              >
+                <Box component="span" sx={{ color: goldLight }}>{section.number}</Box>
+                {section.label}
+                <Box component="span" aria-hidden sx={{ ml: 'auto', color: goldLight, display: { xs: 'none', sm: 'inline' } }}>→</Box>
+              </Box>
+            ))}
+          </Box>
         </Container>
       </Box>
 
-      <Section id="about" eyebrow="About us" title="Your guide through complex tax rules" intro="Tax law is broad and changes often. We bring tax consultants and advisors together under one roof, so that you have one place to take your questions.">
+      <Section id="about" title="Your guide through complex tax rules" intro="Tax law is broad and changes often. We bring tax consultants and advisors together under one roof, so that you have one place to take your questions.">
         <Stack spacing={2} sx={{ maxWidth: 820, mb: 4 }}>
           <Typography>
             Our team includes enrolled agents, certified bookkeepers, chartered accountants, financial advisors and registered tax return preparers who hold Preparer Tax Identification Numbers (PTINs). We are a tax consulting firm and an IRS Electronic Return Originator (ERO).
@@ -78,7 +107,7 @@ export function HomePage() {
         </Box>
       </Section>
 
-      <Section id="solutions" shaded eyebrow="Solutions" title="Services for individuals and businesses" intro={`Browse ${catalog.length} services with descriptions and pricing in the Shop.`}>
+      <Section id="solutions" shaded title="Services for individuals and businesses" intro={`Browse ${catalog.length} services with descriptions and pricing in the Shop.`}>
         <Grid>
           {solutions.map(([title, text, action, href]) => (
             <InfoCard key={title} title={title} text={text}>
@@ -97,34 +126,34 @@ export function HomePage() {
         </Grid>
       </Section>
 
-      <Section id="bookkeeping" eyebrow="Bookkeeping" title="Accurate books, clearer decisions" intro="We work with individuals, partnerships, not-for-profit organizations, small businesses and corporations across a range of industries. Well-kept records help you understand financial health, find opportunities to improve profitability and manage cash flow.">
+      <Section id="bookkeeping" title="Accurate books, clearer decisions" intro="We work with individuals, partnerships, not-for-profit organizations, small businesses and corporations across a range of industries. Well-kept records help you understand financial health, find opportunities to improve profitability and manage cash flow.">
         <Grid columns={2}>
           <InfoCard title="Records and reporting"><Points items={['Monthly operating statements', 'Bank reconciliations', 'General ledger and balance sheets', 'Financial graphs and budgets']} /></InfoCard>
           <InfoCard title="QuickBooks support"><Points items={['Installation and initial setup', 'Choosing between Pro, Premier and Enterprise', 'Periodic review of data files', 'Ongoing support']} /></InfoCard>
         </Grid>
       </Section>
 
-      <Section id="payroll" shaded eyebrow="Payroll" title="Payroll that supports the whole business" intro="Whether you employ one person or a thousand, payroll must be accurate and on time. Late or incorrect payroll tax payments can lead to penalties, and well-managed payroll data supports compliance and planning.">
+      <Section id="payroll" shaded title="Payroll that supports the whole business" intro="Whether you employ one person or a thousand, payroll must be accurate and on time. Late or incorrect payroll tax payments can lead to penalties, and well-managed payroll data supports compliance and planning.">
         <Grid columns={2}>
           <InfoCard title="Payroll calculations"><Points items={['Federal, state and local payroll taxes', 'Hourly pay and straight salary', 'Commissions and bonuses', 'General reimbursements']} /></InfoCard>
           <InfoCard title="Business value"><Points items={['Support for payroll compliance', 'Insight from payroll data', 'Packages that combine bookkeeping, payroll and tax filing', 'One point of contact']} /></InfoCard>
         </Grid>
       </Section>
 
-      <Section id="quality" eyebrow="Quality and security" title="Standards we work to" intro="We follow applicable laws and industry standards, deliver promptly and measure our success by client satisfaction.">
+      <Section id="standards" title="Standards we work to" intro="We follow applicable laws and industry standards, deliver promptly and measure our success by client satisfaction.">
         <Grid>
           <InfoCard title="Controlled access" text="Our policy limits access to personal information to personnel who need it, with training on security and compliance policies." />
           <InfoCard title="Protected data" text="Our policy calls for encryption, firewalls, secure passwords and regular backups of servers that store visitor information." />
           <InfoCard title="Your choices" text="You may ask what personal information we hold about you and request correction or deletion." />
         </Grid>
-        <Button component={Link} href="/quality-and-security/" variant="outlined" sx={{ mt: 3 }}>Read the full quality and security policy</Button>
+        <InlinePolicy />
       </Section>
 
-      <Section id="team" shaded eyebrow="Leadership" title="Our team">
+      <Section id="team" shaded title="Our team">
         <Grid>{team.map((person) => <InfoCard key={person.name} title={person.name} text={person.role} />)}</Grid>
       </Section>
 
-      <Section id="contact" eyebrow="Contact" title="Talk to a specialist" intro="Tell us what you need and we will confirm the scope, fee and documents. Please do not send Social Security numbers, card numbers or bank details by email or chat.">
+      <Section id="contact" title="Talk to a specialist" intro="Tell us what you need and we will confirm the scope, fee and documents. Please do not send Social Security numbers, card numbers or bank details by email or chat.">
         <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2} sx={{ alignItems: { xs: 'stretch', sm: 'flex-start' }, mb: 4 }}>
           <Button variant="contained" href={requestLink(contact.email, 'General enquiry')}>{contact.email}</Button>
           <Button variant="outlined" href={telLink}>Call {contact.phone}</Button>

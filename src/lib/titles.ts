@@ -1,7 +1,7 @@
 import type { ContentSlug } from './routes';
 
 export const contentTitles: Record<ContentSlug, string> = {
-  'quality-and-security': 'Quality and Security',
+  'quality-and-security': 'Standards Policy',
   'legal': 'Legal',
   'privacy': 'Privacy Statement',
   'security': 'Security',

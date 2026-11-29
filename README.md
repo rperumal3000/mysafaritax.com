@@ -2,7 +2,7 @@
 
 Public website for `mysafaritax.com`, replacing the WordPress site.
 
-**Version:** v1.2.0  
+**Version:** v1.3.0  
 **Status:** Public pages only. Accounts and checkout are not yet available.
 
 ## Architecture
@@ -23,7 +23,7 @@ Public website for `mysafaritax.com`, replacing the WordPress site.
 
 | URL | Screen |
 |---|---|
-| `/` | Single page: about, solutions, bookkeeping, payroll, quality and security, team, contact |
+| `/` | Single page: about, solutions, bookkeeping, payroll, standards, team, contact, each numbered 01–07 |
 | `/shop/` | All 77 services with icon, title, subtitle, description and price |
 | `/legal/`, `/privacy/`, `/security/`, `/terms-of-service/` | Current policies (need legal review) |
 | `/quality-and-security/` and other legal URLs | Earlier policy and terms text, linked from Legal |
@@ -42,7 +42,8 @@ on a phone-sized screen before every release, and keep new code out of the first
 ## Header and footer
 
 Both follow the design of the USLargestSalvageNetwork.com home page, with MySafariTax
-branding and content.
+branding and content. Below the header, a contact line shows the address, phone, email and
+accepted card names. The footer has the USLN-style explore links and collapsible lists.
 
 ## Development
 
@@ -68,6 +69,7 @@ password hashes, credentials or tokens.
 - [ ] Review legal pages (dated 2018) and the tax-calculator and audit-representation claims
 - [ ] Verify team credentials, IRS authorization statements and the "Safari Inc." wording
 - [ ] Add logo and images from the WordPress uploads backup
+- [ ] Confirm accepted cards and the address shown in the contact line; add official card artwork if wanted
 - [ ] Attorney review of the new Privacy, Security and Terms of Service pages
 - [ ] Owner review of the rewritten page text, service descriptions and footer disclaimer
 - [ ] Import current data from a fresh backup at cutover
