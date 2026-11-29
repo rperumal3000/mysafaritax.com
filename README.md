@@ -2,7 +2,7 @@
 
 Public website for `mysafaritax.com`, replacing the WordPress site.
 
-**Version:** v1.3.0  
+**Version:** v1.4.0  
 **Status:** Public pages only. Accounts and checkout are not yet available.
 
 ## Architecture

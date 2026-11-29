@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4.0 — Fixed contact line and call or email choice
+
+- The contact line now stays on screen with the header, in a compact form on phones.
+- Request service in the Shop offers a choice of calling or emailing.
+- Removed the earlier Terms of Service and 2018 Privacy Statement links from the footer.
+
 ## v1.3.0 — Numbered sections, contact line and footer lists
 
 - Renamed Quality & Security to Our Standards.

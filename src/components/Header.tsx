@@ -19,9 +19,9 @@ export function Header({ path }: { path: string }) {
     <Box
       component="header"
       onKeyDown={(event) => { if (event.key === 'Escape') setOpen(false); }}
-      sx={{ position: 'sticky', top: 0, zIndex: 1100, bgcolor: navy, color: 'white', boxShadow: '0 10px 30px #0f172a29', maxHeight: '100dvh', overflowY: 'auto' }}
+      sx={{ bgcolor: navy, color: 'white' }}
     >
-      <Box sx={{ ...wrap, minHeight: 76, display: 'flex', alignItems: 'center', justifyContent: 'space-between', columnGap: 3, [mobile]: { minHeight: 70, flexWrap: 'wrap', pt: '14px', pb: open ? 0 : '14px' } }}>
+      <Box sx={{ ...wrap, minHeight: 76, display: 'flex', alignItems: 'center', justifyContent: 'space-between', columnGap: 3, [mobile]: { minHeight: 62, flexWrap: 'wrap', pt: '10px', pb: open ? 0 : '10px' } }}>
         <Box component={Link} href="/" onClick={() => setOpen(false)} sx={{ display: 'flex', alignItems: 'center', gap: 1.5, color: 'white', textDecoration: 'none' }}>
           <BrandMark />
           <Box component="span" sx={{ fontSize: 24, fontWeight: 800, lineHeight: 1.2 }}>
