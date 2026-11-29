@@ -2,12 +2,12 @@
 
 Public website for `mysafaritax.com`, replacing the WordPress site.
 
-**Version:** v1.0.0  
-**Status:** Front end in review. Not production ready.
+**Version:** v1.1.0  
+**Status:** Public pages only. Accounts and checkout are not yet available.
 
 ## Architecture
 
-- React, TypeScript, Material UI, Emotion and Vite, hosted on Cloudflare Pages
+- React, TypeScript, Material UI, Emotion and Vite, hosted on Cloudflare Workers static assets (`wrangler.jsonc`)
 - Separate public-site repository; shared business capabilities come from PilotCore APIs
   (see the `rperumal3000/SalvagePilot` README)
 - This release is static: no accounts, cart, checkout, payments, uploads or forms
@@ -19,6 +19,12 @@ Public website for `mysafaritax.com`, replacing the WordPress site.
 | `src/pages/`, `src/components/` | Screens and shared layout |
 | `public/_redirects`, `public/_headers` | Old URL redirects and security headers |
 
+## Header and footer
+
+The header and footer follow the design of the USLargestSalvageNetwork.com home page
+(`src/components/Header.tsx`, `Footer.tsx` and `Brand.tsx`), with MySafariTax branding
+and content. The footer disclaimer is new wording and needs owner review.
+
 ## Development
 
 ```bash
@@ -28,7 +34,8 @@ npm run build
 npm run dev
 ```
 
-Cloudflare Pages: build command `npm run build`, output `dist`, Node 22.18 or later.
+Cloudflare Workers Builds (Worker `mysafaritax-com`): build command `npm run build`, Node 22.18 or later.
+`wrangler.jsonc` publishes `dist` and serves the app for deep links.
 
 ## Data rules
 

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import { filterServices, formatPrice, requestLink, type Service } from '../src/lib/catalog.ts';
+import { exploreNav, legalNav, mainNav } from '../src/lib/nav.ts';
 import { accountPaths, contentSlugs, resolveRoute } from '../src/lib/routes.ts';
 import { contentTitles } from '../src/lib/titles.ts';
 
@@ -47,4 +48,18 @@ test('old WordPress URLs resolve', () => {
 
 test('content titles match content files', () => {
   for (const slug of contentSlugs) assert.equal(contentTitles[slug], read(`src/content/${slug}.json`).title);
+});
+
+test('header and footer links open real pages', () => {
+  for (const [label, href] of [...mainNav, ...exploreNav, ...legalNav]) {
+    assert.notEqual(resolveRoute(href).page, 'not-found', `${label} ${href}`);
+  }
+  assert.deepEqual(mainNav.at(-1), ['Contact Us', '/contact/']);
+});
+
+test('Cloudflare serves deep links from the single-page app', () => {
+  const config = read('wrangler.jsonc');
+  assert.equal(config.name, 'mysafaritax-com');
+  assert.equal(config.assets.directory, './dist');
+  assert.equal(config.assets.not_found_handling, 'single-page-application');
 });

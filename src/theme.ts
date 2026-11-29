@@ -3,6 +3,15 @@ import { createTheme } from '@mui/material/styles';
 export const navy = '#0b1020';
 export const goldLight = '#e8cf9d';
 
+/** Shared header content width, matching the USLN design. */
+export const wrap = {
+  width: '100%',
+  maxWidth: 1250,
+  mx: 'auto',
+  px: '24px',
+  '@media (max-width:520px)': { px: '20px' },
+} as const;
+
 const serif = { fontFamily: '"Playfair Display", Georgia, serif', fontWeight: 700 };
 
 export const theme = createTheme({
