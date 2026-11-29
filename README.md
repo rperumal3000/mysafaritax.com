@@ -1,1 +1,45 @@
-# mysafaritax.com
+# MySafariTax
+
+Public website for `mysafaritax.com`, replacing the WordPress site.
+
+**Version:** v1.0.0  
+**Status:** Front end in review. Not production ready.
+
+## Architecture
+
+- React, TypeScript, Material UI, Emotion and Vite, hosted on Cloudflare Pages
+- Separate public-site repository; shared business capabilities come from PilotCore APIs
+  (see the `rperumal3000/SalvagePilot` README)
+- This release is static: no accounts, cart, checkout, payments, uploads or forms
+
+| Path | Contents |
+|---|---|
+| `src/content/` | Page text, services and contact details converted from WordPress |
+| `src/lib/` | Routing and catalog logic |
+| `src/pages/`, `src/components/` | Screens and shared layout |
+| `public/_redirects`, `public/_headers` | Old URL redirects and security headers |
+
+## Development
+
+```bash
+npm ci
+npm test
+npm run build
+npm run dev
+```
+
+Cloudflare Pages: build command `npm run build`, output `dist`, Node 22.18 or later.
+
+## Data rules
+
+This repository is public. Never commit backups, database exports, customer data,
+password hashes, credentials or tokens.
+
+## Before production
+
+- [ ] PilotCore backend: sign-in with existing passwords, accounts, orders, documents, checkout
+- [ ] Confirm prices for services 17g, 25, 26, 30, 35, 36, 37, 38, 39 and 42 (currently withheld)
+- [ ] Review legal pages (dated 2018) and the tax-calculator and audit-representation claims
+- [ ] Verify team credentials, IRS authorization statements and the "Safari Inc." wording
+- [ ] Add logo and images from the WordPress uploads backup
+- [ ] Import current data from a fresh backup at cutover

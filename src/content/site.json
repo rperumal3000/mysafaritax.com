@@ -1,0 +1,37 @@
+{
+ "contact": {
+  "email": "support@mysafaritax.com",
+  "phone": "+1 302-648-1234",
+  "whatsapp": "+1 732-743-5930",
+  "hours": {
+   "Mon-Sat": "9 am - 6 pm EST",
+   "Sun": "10 am - 4 pm EST"
+  },
+  "addresses": {
+   "Delaware": "9 E Loockerman St Ste 202, Dover, DE 19901-7347",
+   "Texas": "1940 Fountain View Dr #1008, Houston, TX 77057-3206",
+   "New Jersey": "180 Talmadge Rd Ste 670, Edison, NJ 08817-2860"
+  }
+ },
+ "heroSlides": [
+  "Affordable price to File your Tax Returns",
+  "We file Quality Tax Return not Quantity Tax Return",
+  "Plan Your Taxes before Taxes Plan Your Penalty",
+  "One Stop Destination for all Tax Consultation",
+  "Revolutionize the Classical way of Filing your Tax Return"
+ ],
+ "team": [
+  {
+   "name": "Sri",
+   "role": "President and QuickBooks Advanced ProAdvisor, Harvard University, USA."
+  },
+  {
+   "name": "Diana",
+   "role": "Vice President and QuickBooks Advanced ProAdvisor, Harvard University, USA."
+  },
+  {
+   "name": "Jay",
+   "role": "Director and QuickBooks Advanced ProAdvisor, Harvard University, USA."
+  }
+ ]
+}

@@ -1,0 +1,695 @@
+[
+ {
+  "code": "01",
+  "slug": "01-standard-return-federal",
+  "name": "Federal Tax Return (Form 1040)",
+  "category": "individual",
+  "priceUsd": 40.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "01a",
+  "slug": "01a-non-resident-federal-tax-return-form-1040nr-2",
+  "name": "Non-Resident Federal Tax Return (Form 1040NR)",
+  "category": "individual",
+  "priceUsd": 70.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "02",
+  "slug": "02-each-state-return",
+  "name": "Each State Return",
+  "category": "individual",
+  "priceUsd": 40.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "03",
+  "slug": "03-1099-misc",
+  "name": "1099 Misc",
+  "category": "individual",
+  "priceUsd": 50.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "04",
+  "slug": "04-spouse-election",
+  "name": "Spouse Election",
+  "category": "individual",
+  "priceUsd": 50.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "05",
+  "slug": "05-fbar-and-fatca-processing",
+  "name": "FBAR and FATCA Processing",
+  "category": "individual",
+  "priceUsd": 20.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "06",
+  "slug": "06-city-and-county-tax-filing",
+  "name": "City and County Tax Filing",
+  "category": "individual",
+  "priceUsd": 25.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "07",
+  "slug": "07-itemized-deductions-schedule-a",
+  "name": "Itemized Deductions (Schedule-A)",
+  "category": "individual",
+  "priceUsd": 50.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "08",
+  "slug": "08-schedule-d-per-page",
+  "name": "Schedule-D (Per Page)",
+  "category": "individual",
+  "priceUsd": 20.0,
+  "unit": "per page",
+  "description": ""
+ },
+ {
+  "code": "09",
+  "slug": "09-supplemental-income-and-loss-schedule-e",
+  "name": "Supplemental Income and Loss (Schedule-E)",
+  "category": "individual",
+  "priceUsd": 50.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "10",
+  "slug": "10-notice-and-audit-representation-service",
+  "name": "Notice and Audit Representation Service",
+  "category": "individual",
+  "priceUsd": 100.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "11",
+  "slug": "11-business-tax-filing-1065-1120-or-1120s",
+  "name": "Business Tax Filing (1065, 1120 or 1120S)",
+  "category": "business",
+  "priceUsd": 1200.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "12",
+  "slug": "12-secure-file-storage",
+  "name": "Secure File Storage (Yearly)",
+  "category": "business",
+  "priceUsd": 20.0,
+  "unit": "per year",
+  "description": ""
+ },
+ {
+  "code": "13",
+  "slug": "13-data-entry-services-per-hour",
+  "name": "Data Entry Services (per Hour)",
+  "category": "business",
+  "priceUsd": 10.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "14",
+  "slug": "14-accounting-services-for-small-business",
+  "name": "Accounting Services for Small Business (Bookkeeping, Payroll, Payroll Tax Filing, and Business Tax Filing) - Monthly",
+  "category": "business",
+  "priceUsd": 1000.0,
+  "unit": "per month",
+  "description": "Accounting Services for Small Business (For businesses with up to $25,000 in monthly income)"
+ },
+ {
+  "code": "14a",
+  "slug": "14a-accountant-consultation-fee-per-hour",
+  "name": "Accountant Consultation Fee (per hour)",
+  "category": "business",
+  "priceUsd": 100.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "14b",
+  "slug": "14b-cpa-consultation-fee-per-hour",
+  "name": "CPA Consultation Fee (per hour)",
+  "category": "business",
+  "priceUsd": 200.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "15",
+  "slug": "15-accounting-services-for-medium-size-business",
+  "name": "Accounting Services for Medium Size Business (Bookkeeping, Payroll, Payroll Tax Filing, Business Tax Filing) - Monthly",
+  "category": "business",
+  "priceUsd": 2000.0,
+  "unit": "per month",
+  "description": "Accounting Services for Medium Size Business (For businesses with up to $150,000 monthly income)"
+ },
+ {
+  "code": "16",
+  "slug": "16-accounting-services-for-large-size-business",
+  "name": "Accounting Services for Large Size Business (Bookkeeping, Payroll, Payroll Tax Filing, Business Tax Filing) – Monthly",
+  "category": "business",
+  "priceUsd": 3000.0,
+  "unit": "per month",
+  "description": "Accounting Services for Large Size Business (For every $150,000 income monthly)"
+ },
+ {
+  "code": "17",
+  "slug": "17-company-formation",
+  "name": "Company Formation (LLC, S-Corp or C-Corp)",
+  "category": "business",
+  "priceUsd": 2500.0,
+  "unit": null,
+  "description": "Company Formation, Getting the Federal ID, Operating Agreement, and Opening the bank accounts"
+ },
+ {
+  "code": "17a",
+  "slug": "17a-apply-federal-id-for-new-business",
+  "name": "Apply Federal ID (EIN) using SSN for New Business",
+  "category": "business",
+  "priceUsd": 70.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "17b",
+  "slug": "17b-apply-federal-id-ein-without-ssn-or-itin-for-new-business",
+  "name": "Apply Federal ID (EIN) without SSN or ITIN for New Business",
+  "category": "business",
+  "priceUsd": 200.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "17c",
+  "slug": "17b-apply-itin-for-non-residents",
+  "name": "Apply ITIN For Non-Residents",
+  "category": "individual",
+  "priceUsd": 400.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "17d",
+  "slug": "17c-open-bank-accounts-one-time",
+  "name": "Open Bank Account Service Fee",
+  "category": "business",
+  "priceUsd": 100.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "17e",
+  "slug": "17e-bank-letter",
+  "name": "Bank Letter",
+  "category": "business",
+  "priceUsd": 200.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "17f",
+  "slug": "17c-operating-agreement-for-new-business",
+  "name": "Operating Agreement for New Business",
+  "category": "business",
+  "priceUsd": 350.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "17g",
+  "slug": "33-setup-online-banking-one-time",
+  "name": "Indemnification Agreement and Covenant Not to Sue",
+  "category": "business",
+  "priceUsd": null,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "17h",
+  "slug": "17h-company-partnership-change-fee",
+  "name": "Company Partnership Change Fee",
+  "category": "business",
+  "priceUsd": 2000.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "17i",
+  "slug": "17i-general-council-club-membership",
+  "name": "General Council Club Membership",
+  "category": "business",
+  "priceUsd": 150.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "18",
+  "slug": "18-merchant-payment-account-services-monthly",
+  "name": "Merchant Payment Account Services (Monthly)",
+  "category": "business",
+  "priceUsd": 2000.0,
+  "unit": "per month",
+  "description": ""
+ },
+ {
+  "code": "18a",
+  "slug": "18a-open-merchant-payment-account",
+  "name": "Open Merchant Payment Account",
+  "category": "business",
+  "priceUsd": 300.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "18b",
+  "slug": "18c-integrate-merchant-payment-account-with-your-website",
+  "name": "Integrate Merchant Payment Account with your website",
+  "category": "business",
+  "priceUsd": 300.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "19",
+  "slug": "19-business-annual-reporting",
+  "name": "Business Annual Reporting",
+  "category": "business",
+  "priceUsd": 500.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "20",
+  "slug": "20-advance-tax-planning-services-for-current-year",
+  "name": "Advance Tax Planning Services for Current Year",
+  "category": "individual",
+  "priceUsd": 100.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "21",
+  "slug": "21-last-3-years-tax-return-evaluation-service",
+  "name": "Last 3 Years Tax Return Evaluation Service",
+  "category": "individual",
+  "priceUsd": 100.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "22",
+  "slug": "22-extension-filing-service",
+  "name": "Extension Filing Service",
+  "category": "individual",
+  "priceUsd": 10.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "23",
+  "slug": "23-tax-consultation-on-business-incorporation-other-aspects",
+  "name": "Tax Consultation on Business Incorporation/Other Aspects",
+  "category": "individual",
+  "priceUsd": 100.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "24",
+  "slug": "24-tax-advisory-and-planning-services",
+  "name": "Tax Advisory And Planning Services",
+  "category": "individual",
+  "priceUsd": 100.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "25",
+  "slug": "25-w4-assistance",
+  "name": "W4 assistance",
+  "category": "business",
+  "priceUsd": null,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "26",
+  "slug": "26-address-sponsorship-for-irs-communications",
+  "name": "Address Sponsorship For IRS Communications (Yearly)",
+  "category": "business",
+  "priceUsd": null,
+  "unit": "per year",
+  "description": ""
+ },
+ {
+  "code": "27",
+  "slug": "27-managed-hosting-services",
+  "name": "Managed Hosting Services (Yearly)",
+  "category": "business",
+  "priceUsd": 250.0,
+  "unit": "per year",
+  "description": ""
+ },
+ {
+  "code": "27a",
+  "slug": "27a-purchase-domain-name-yearly",
+  "name": "Purchase Domain Name (Yearly)",
+  "category": "business",
+  "priceUsd": 20.0,
+  "unit": "per year",
+  "description": ""
+ },
+ {
+  "code": "27b",
+  "slug": "27b-setup-and-configure-domain-name-and-email-account",
+  "name": "Setup and Configure Domain Name and Email Account",
+  "category": "business",
+  "priceUsd": 60.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "27c",
+  "slug": "27c-website-software-fee-yearly",
+  "name": "Website Software Fee (Yearly)",
+  "category": "business",
+  "priceUsd": 500.0,
+  "unit": "per year",
+  "description": "Website Software (OS, Server Software, Theme and Plug-ins) Fee (Yearly)"
+ },
+ {
+  "code": "27d",
+  "slug": "27d-website-server-hardware-fee-yearly",
+  "name": "Website Server Hardware Fee (Yearly)",
+  "category": "business",
+  "priceUsd": 500.0,
+  "unit": "per year",
+  "description": "Website Server Server Fee (Yearly)"
+ },
+ {
+  "code": "28",
+  "slug": "28-website-development-per-page",
+  "name": "WebSite Development (per Static Page)",
+  "category": "business",
+  "priceUsd": 30.0,
+  "unit": "per page",
+  "description": ""
+ },
+ {
+  "code": "29",
+  "slug": "29-mobile-app-development-per-page",
+  "name": "Mobile App Development (per Static Page)",
+  "category": "business",
+  "priceUsd": 30.0,
+  "unit": "per page",
+  "description": ""
+ },
+ {
+  "code": "30",
+  "slug": "30-digital-mailbox-address-monthly",
+  "name": "Digital Mailbox Address (Yearly)",
+  "category": "business",
+  "priceUsd": null,
+  "unit": "per year",
+  "description": ""
+ },
+ {
+  "code": "30a",
+  "slug": "30a-digital-mailbox-setup-one-time",
+  "name": "Digital Mailbox Setup (One-Time)",
+  "category": "business",
+  "priceUsd": 60.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "31",
+  "slug": "34-payroll-for-first-25-employees",
+  "name": "Immigration Services - Attorney Fee for H1B Filing",
+  "category": "business",
+  "priceUsd": 3000.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "31a",
+  "slug": "31a-immigration-services-attorney-fee-for-h4-filing",
+  "name": "Immigration Services - Attorney Fee for H4 Filing",
+  "category": "business",
+  "priceUsd": 2000.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "32",
+  "slug": "32-immigration-services-attorney-fee-for-l1-filing",
+  "name": "Immigration Services - Attorney Fee for L1 Filing",
+  "category": "business",
+  "priceUsd": 5000.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "32a",
+  "slug": "32a-immigration-services-attorney-fee-for-l2-filing",
+  "name": "Immigration Services - Attorney Fee for L2 Filing",
+  "category": "business",
+  "priceUsd": 2000.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "33",
+  "slug": "33-immigration-services-attorney-fee-for-green-card-filing",
+  "name": "Immigration Services - Attorney Fee for Green Card Filing",
+  "category": "business",
+  "priceUsd": 10000.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "34",
+  "slug": "34-immigration-services-attorney-fee-for-citizenship-filing",
+  "name": "Immigration Services - Attorney Fee for Citizenship Filing",
+  "category": "business",
+  "priceUsd": 2000.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "35",
+  "slug": "36-payroll-per-employee-for-next-51-75-employees",
+  "name": "Employment Agreement",
+  "category": "business",
+  "priceUsd": null,
+  "unit": null,
+  "description": "Payroll Per Employee (For Next 51-75 Employees)"
+ },
+ {
+  "code": "36",
+  "slug": "37-payroll-per-employee-for-above-76-employees",
+  "name": "Independent Contractor Agreement",
+  "category": "business",
+  "priceUsd": null,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "37",
+  "slug": "37-sexual-harassment-prevention-policy",
+  "name": "Sexual Harassment Prevention Policy",
+  "category": "business",
+  "priceUsd": null,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "38",
+  "slug": "37a-employee-benefits-and-policies",
+  "name": "Employee Benefits and Policies",
+  "category": "business",
+  "priceUsd": null,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "39",
+  "slug": "39-attorney-retainer-fee-for-legal-matters",
+  "name": "Attorney Retainer Fee for legal matters",
+  "category": "business",
+  "priceUsd": null,
+  "unit": null,
+  "description": "Attorney Retainer Fee or legal matters"
+ },
+ {
+  "code": "40",
+  "slug": "40-paralegal-consultation-fee-per-hour",
+  "name": "Paralegal Consultation Fee (per hour)",
+  "category": "business",
+  "priceUsd": 200.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "41",
+  "slug": "41-attorney-legal-consultation-fee-per-hour",
+  "name": "Attorney Legal Consultation Fee (per hour)",
+  "category": "business",
+  "priceUsd": 350.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "42",
+  "slug": "42-senior-attorney-legal-consultation-fee",
+  "name": "Senior Attorney Legal Consultation Fee (per hour)",
+  "category": "business",
+  "priceUsd": null,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "43",
+  "slug": "43-onsite-it-engineer-fee-per-hour",
+  "name": "Onsite IT Engineer Fee (per hour)",
+  "category": "business",
+  "priceUsd": 60.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "43a",
+  "slug": "43a-remote-it-engineer-fee-per-hour",
+  "name": "Remote IT Engineer Fee (per hour)",
+  "category": "business",
+  "priceUsd": 30.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "44",
+  "slug": "44-onsite-senior-it-engineer-fee-per-hour",
+  "name": "Onsite Senior IT Engineer Fee (per hour)",
+  "category": "business",
+  "priceUsd": 120.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "44a",
+  "slug": "44a-remote-senior-it-engineer-fee-per-hour",
+  "name": "Remote Senior IT Engineer Fee (per hour)",
+  "category": "business",
+  "priceUsd": 60.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "45",
+  "slug": "45-onsite-it-solution-architect-fee-per-hour",
+  "name": "Onsite IT Solution Architect Fee (per hour)",
+  "category": "business",
+  "priceUsd": 150.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "45a",
+  "slug": "45a-remote-it-solution-architect-fee-per-hour-1",
+  "name": "Remote IT Solution Architect Fee (per hour)",
+  "category": "business",
+  "priceUsd": 75.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "46",
+  "slug": "46-onsite-it-enterprise-architect-fee-per-hour",
+  "name": "Onsite IT Enterprise Architect Fee (per hour)",
+  "category": "business",
+  "priceUsd": 200.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "46a",
+  "slug": "46a-remote-it-enterprise-architect-fee-per-hour",
+  "name": "Remote IT Enterprise Architect Fee (per hour)",
+  "category": "business",
+  "priceUsd": 100.0,
+  "unit": "per hour",
+  "description": ""
+ },
+ {
+  "code": "47",
+  "slug": "38-setup-timesheet-management-system",
+  "name": "Setup Timesheet Management System, Software FREE",
+  "category": "business",
+  "priceUsd": 500.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "48",
+  "slug": "48-employee-management-system-staff-organization-training-goal-performance",
+  "name": "Setup Employee Management System (Staff, Organization, Training, Goal, Performance), Software FREE",
+  "category": "business",
+  "priceUsd": 500.0,
+  "unit": null,
+  "description": "Employee Management System (Staff, Organization, Training, Goal, Performance), Software FREE"
+ },
+ {
+  "code": "49",
+  "slug": "49-hr-management-system-recruitment-calendar-assets-events-meetings",
+  "name": "Setup HR Management System (Recruitment, Calendar, Assets, Events, Meetings), Software FREE",
+  "category": "business",
+  "priceUsd": 500.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "50",
+  "slug": "50-project-management-system-quotations-estimates-clients-invoices-subscriptions-expenses-projects-tasks-tickets-meetings-messages",
+  "name": "Setup Project Management System (Quotations, Estimates, Clients, Invoices, Subscriptions, Expenses, Projects, Tasks, Tickets, Meetings, Messages), Software FREE",
+  "category": "business",
+  "priceUsd": 500.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "51",
+  "slug": "51-document-management-system",
+  "name": "Setup Document Management System, Software FREE",
+  "category": "business",
+  "priceUsd": 500.0,
+  "unit": null,
+  "description": ""
+ },
+ {
+  "code": "52",
+  "slug": "52-learning-management-system",
+  "name": "Setup Learning Management System, Software FREE",
+  "category": "business",
+  "priceUsd": 500.0,
+  "unit": null,
+  "description": ""
+ }
+]
