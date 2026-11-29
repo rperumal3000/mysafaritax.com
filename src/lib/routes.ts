@@ -1,6 +1,10 @@
 export const contentSlugs = [
-  'quality-and-security',
+  'legal',
   'privacy',
+  'security',
+  'terms-of-service',
+  'quality-and-security',
+  'privacy-statement-2018',
   'safari-tax-llc-terms-of-use',
   'my-safari-tax-terms-of-use',
   'mysafaritax-terms-of-service',

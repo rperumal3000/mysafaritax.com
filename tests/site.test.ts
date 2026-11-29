@@ -81,6 +81,13 @@ test('menu and footer links open real pages and sections', () => {
   assert.deepEqual(mainNav.at(-1), ['Contact Us', '/#contact']);
 });
 
+test('footer has the legal links and every legal page link opens', () => {
+  assert.deepEqual(legalNav.slice(0, 4).map(([label]) => label), ['Legal', 'Privacy', 'Security', 'Terms of Service']);
+  const links = read('src/content/legal.json').blocks.flatMap((block: { links?: { href: string }[] }) => block.links ?? []);
+  assert.equal(links.length, 8);
+  for (const { href } of links) assert.equal(resolveRoute(href).page, 'content', href);
+});
+
 test('Cloudflare serves deep links from the single-page app', () => {
   const config = read('wrangler.jsonc');
   assert.equal(config.name, 'mysafaritax-com');

@@ -25,7 +25,8 @@ Public website for `mysafaritax.com`, replacing the WordPress site.
 |---|---|
 | `/` | Single page: about, solutions, bookkeeping, payroll, quality and security, team, contact |
 | `/shop/` | All 77 services with icon, title, subtitle, description and price |
-| `/quality-and-security/` and the legal URLs | Original policy and terms text |
+| `/legal/`, `/privacy/`, `/security/`, `/terms-of-service/` | Current policies (need legal review) |
+| `/quality-and-security/` and other legal URLs | Earlier policy and terms text, linked from Legal |
 
 Old URLs keep working: former page URLs scroll to their section, and `/product/<slug>/`
 opens the Shop at that service.
@@ -67,5 +68,6 @@ password hashes, credentials or tokens.
 - [ ] Review legal pages (dated 2018) and the tax-calculator and audit-representation claims
 - [ ] Verify team credentials, IRS authorization statements and the "Safari Inc." wording
 - [ ] Add logo and images from the WordPress uploads backup
+- [ ] Attorney review of the new Privacy, Security and Terms of Service pages
 - [ ] Owner review of the rewritten page text, service descriptions and footer disclaimer
 - [ ] Import current data from a fresh backup at cutover
