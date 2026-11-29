@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.5.0 — Light home hero, Zelle and working hours
+
+- The top of the home page now has a light background; the numbered section index stays dark.
+- Added Zelle to the accepted payments in the contact line.
+- Added working hours to the contact line after the email address.
+- Removed Sunday working hours.
+
 ## v1.4.0 — Fixed contact line and call or email choice
 
 - The contact line now stays on screen with the header, in a compact form on phones.

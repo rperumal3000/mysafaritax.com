@@ -4,8 +4,7 @@
   "phone": "+1 302-648-1234",
   "whatsapp": "+1 732-743-5930",
   "hours": {
-   "Mon-Sat": "9 am - 6 pm EST",
-   "Sun": "10 am - 4 pm EST"
+   "Mon-Sat": "9 am - 6 pm EST"
   },
   "addresses": {
    "Delaware": "9 E Loockerman St Ste 202, Dover, DE 19901-7347",

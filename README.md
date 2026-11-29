@@ -2,7 +2,7 @@
 
 Public website for `mysafaritax.com`, replacing the WordPress site.
 
-**Version:** v1.4.0  
+**Version:** v1.5.0  
 **Status:** Public pages only. Accounts and checkout are not yet available.
 
 ## Architecture
@@ -69,7 +69,7 @@ password hashes, credentials or tokens.
 - [ ] Review legal pages (dated 2018) and the tax-calculator and audit-representation claims
 - [ ] Verify team credentials, IRS authorization statements and the "Safari Inc." wording
 - [ ] Add logo and images from the WordPress uploads backup
-- [ ] Confirm accepted cards and the address shown in the contact line; add official card artwork if wanted
+- [ ] Confirm accepted payment methods, working hours and the address shown in the contact line; add official card artwork if wanted
 - [ ] Attorney review of the new Privacy, Security and Terms of Service pages
 - [ ] Owner review of the rewritten page text, service descriptions and footer disclaimer
 - [ ] Import current data from a fresh backup at cutover
