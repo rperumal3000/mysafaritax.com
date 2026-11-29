@@ -56,3 +56,10 @@ test('header and footer links open real pages', () => {
   }
   assert.deepEqual(mainNav.at(-1), ['Contact Us', '/contact/']);
 });
+
+test('Cloudflare serves deep links from the single-page app', () => {
+  const config = read('wrangler.jsonc');
+  assert.equal(config.name, 'mysafaritax-com');
+  assert.equal(config.assets.directory, './dist');
+  assert.equal(config.assets.not_found_handling, 'single-page-application');
+});

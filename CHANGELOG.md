@@ -6,6 +6,7 @@
   gold Contact Us button, expanding mobile menu, and a footer with service discovery,
   disclaimer and legal links.
 - The footer lists all 77 services in two collapsible groups.
+- Added `wrangler.jsonc` so Cloudflare publishes `dist`, serves deep links and builds previews.
 
 ## v1.0.0 — React front end
 

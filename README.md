@@ -7,7 +7,7 @@ Public website for `mysafaritax.com`, replacing the WordPress site.
 
 ## Architecture
 
-- React, TypeScript, Material UI, Emotion and Vite, hosted on Cloudflare Pages
+- React, TypeScript, Material UI, Emotion and Vite, hosted on Cloudflare Workers static assets (`wrangler.jsonc`)
 - Separate public-site repository; shared business capabilities come from PilotCore APIs
   (see the `rperumal3000/SalvagePilot` README)
 - This release is static: no accounts, cart, checkout, payments, uploads or forms
@@ -34,7 +34,8 @@ npm run build
 npm run dev
 ```
 
-Cloudflare Pages: build command `npm run build`, output `dist`, Node 22.18 or later.
+Cloudflare Workers Builds (Worker `mysafaritax-com`): build command `npm run build`, Node 22.18 or later.
+`wrangler.jsonc` publishes `dist` and serves the app for deep links.
 
 ## Data rules
 
