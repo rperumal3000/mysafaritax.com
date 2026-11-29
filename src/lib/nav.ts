@@ -35,6 +35,4 @@ export const policyNav = [
   ['Standards Policy', '/quality-and-security/'],
   ['Terms of Use', '/safari-tax-llc-terms-of-use/'],
   ['Online Tax Preparation Terms', '/my-safari-tax-terms-of-use/'],
-  ['Terms of Service (earlier)', '/mysafaritax-terms-of-service/'],
-  ['Privacy Statement (2018)', '/privacy-statement-2018/'],
 ] as const;

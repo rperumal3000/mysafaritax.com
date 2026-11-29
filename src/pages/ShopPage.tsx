@@ -1,7 +1,7 @@
 import { Box, Button, Container, Stack, Tab, Tabs, TextField, Typography } from '@mui/material';
 import { useState } from 'react';
 import { Grid, PageHeader } from '../components/Common';
-import { contact } from '../data';
+import { contact, telLink } from '../data';
 import { filterServices, formatPrice, requestLink, type Category, type Service } from '../lib/catalog';
 import { icons } from '../lib/icons';
 import { shopCatalog } from '../shopData';
@@ -9,12 +9,13 @@ import { shopCatalog } from '../shopData';
 function ServiceCard({ service, selected }: { service: Service; selected: boolean }) {
   // Phones show three lines until "Read more"; larger screens always show the full text.
   const [open, setOpen] = useState(selected);
+  const [contacting, setContacting] = useState(false);
   return (
     <Box
       component="article"
       id={service.slug}
       aria-labelledby={`${service.slug}-title`}
-      sx={{ scrollMarginTop: 92, contentVisibility: 'auto', containIntrinsicHeight: 'auto 300px', display: 'flex', flexDirection: 'column', bgcolor: 'white', borderRadius: 1.5, p: { xs: 2, sm: 3 }, border: selected ? '2px solid #8b6429' : '1px solid #e3e8f0' }}
+      sx={{ scrollMarginTop: 16, contentVisibility: 'auto', containIntrinsicHeight: 'auto 300px', display: 'flex', flexDirection: 'column', bgcolor: 'white', borderRadius: 1.5, p: { xs: 2, sm: 3 }, border: selected ? '2px solid #8b6429' : '1px solid #e3e8f0' }}
     >
       <Stack direction="row" spacing={1.5} sx={{ alignItems: 'flex-start' }}>
         <Box component="span" aria-hidden="true" sx={{ width: 28, height: 28, flexShrink: 0, display: 'grid', placeItems: 'center', borderRadius: 1, bgcolor: '#f1f3f5', color: '#425466', fontFamily: 'system-ui, sans-serif', fontSize: 20, lineHeight: 1 }}>
@@ -44,8 +45,17 @@ function ServiceCard({ service, selected }: { service: Service; selected: boolea
       </Button>
       <Stack direction="row" useFlexGap sx={{ mt: 'auto', pt: { xs: 1, sm: 2.5 }, flexWrap: 'wrap', gap: 1.5, alignItems: 'center', justifyContent: 'space-between' }}>
         <Typography sx={{ fontWeight: 800, fontSize: '1.15rem' }}>{formatPrice(service)}</Typography>
-        <Button variant="contained" href={requestLink(contact.email, service.name)} aria-label={`Request: ${service.name}`}>Request service</Button>
+        <Button variant="contained" onClick={() => setContacting(!contacting)} aria-expanded={contacting} aria-controls={contacting ? `${service.slug}-contact` : undefined} aria-label={`Request service: ${service.name}`}>
+          Request service
+        </Button>
       </Stack>
+      {contacting && (
+        <Stack id={`${service.slug}-contact`} role="group" aria-label={`Contact us about ${service.name}`} spacing={1} sx={{ mt: 2, pt: 2, borderTop: '1px solid #e3e8f0' }}>
+          <Typography variant="body2" sx={{ fontWeight: 700 }}>How would you like to reach us?</Typography>
+          <Button variant="outlined" href={telLink}>Call {contact.phone}</Button>
+          <Button variant="outlined" href={requestLink(contact.email, service.name)} sx={{ overflowWrap: 'anywhere' }}>Email {contact.email}</Button>
+        </Stack>
+      )}
     </Box>
   );
 }
@@ -64,7 +74,7 @@ export function ShopPage({ selected, hash }: { selected?: string; hash: string }
       <Container maxWidth="lg" sx={{ py: 5 }}>
         <Stack spacing={3}>
           <Typography sx={{ maxWidth: 800 }}>
-            Online ordering is not available yet. Choose Request service to email us, and we will confirm the scope and fee.
+            Online ordering is not available yet. Choose Request service to call or email us, and we will confirm the scope and fee.
           </Typography>
           <Tabs value={category} onChange={(_, value) => setCategory(value)} variant="scrollable" aria-label="Service category">
             <Tab value="all" label="All" />

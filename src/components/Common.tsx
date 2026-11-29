@@ -26,7 +26,7 @@ export function Grid({ children, columns = 3 }: { children: ReactNode; columns?:
 export function Section({ id, title, intro, shaded, children }: { id: SectionId; title: string; intro?: string; shaded?: boolean; children: ReactNode }) {
   const { number, label } = homeSections.find((section) => section.id === id)!;
   return (
-    <Box component="section" id={id} aria-labelledby={`${id}-title`} sx={{ scrollMarginTop: 76, py: { xs: 6, md: 9 }, bgcolor: shaded ? 'white' : 'transparent' }}>
+    <Box component="section" id={id} aria-labelledby={`${id}-title`} sx={{ py: { xs: 6, md: 9 }, bgcolor: shaded ? 'white' : 'transparent' }}>
       <Container maxWidth="lg">
         <Box sx={{ display: 'flex', alignItems: 'flex-start', gap: { xs: 1.5, sm: 2.5 } }}>
           <Box aria-hidden sx={{ flexShrink: 0, p: { xs: '9px', sm: '12px' }, borderRadius: '10px', bgcolor: '#f4e9d5', color: '#8b6429', fontSize: { xs: 16, sm: 20 }, fontWeight: 800, lineHeight: 1.2 }}>

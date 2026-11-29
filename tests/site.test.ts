@@ -98,6 +98,13 @@ test('sections are numbered in page order and the policy expands in place', () =
   assert.ok(!home.includes('href="/quality-and-security/"'));
 });
 
+test('shop requests offer call or email, and old policies stay out of the footer', () => {
+  const shop = text('src/pages/ShopPage.tsx');
+  assert.ok(shop.includes('href={telLink}') && shop.includes('href={requestLink(contact.email, service.name)}'));
+  const footer = [...legalNav, ...discoveryNav, ...policyNav].map(([, href]) => href as string);
+  assert.ok(!footer.includes('/mysafaritax-terms-of-service/') && !footer.includes('/privacy-statement-2018/'));
+});
+
 test('Cloudflare serves deep links from the single-page app', () => {
   const config = read('wrangler.jsonc');
   assert.equal(config.name, 'mysafaritax-com');
