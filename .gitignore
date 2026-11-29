@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.DS_Store
+.env*
+# Never commit backups or exported data
+*.gz
+*.zip
+*.sql
+*.csv
