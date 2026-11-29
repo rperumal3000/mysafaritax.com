@@ -105,6 +105,13 @@ test('shop requests offer call or email, and old policies stay out of the footer
   assert.ok(!footer.includes('/mysafaritax-terms-of-service/') && !footer.includes('/privacy-statement-2018/'));
 });
 
+test('contact line lists Zelle and working hours, with no Sunday hours', () => {
+  const bar = text('src/components/ContactBar.tsx');
+  assert.ok(bar.includes("'Zelle'"));
+  assert.ok(bar.indexOf('contact.hours') > bar.indexOf('mailto:'));
+  assert.deepEqual(Object.keys(JSON.parse(text('src/content/site.json')).contact.hours), ['Mon-Sat']);
+});
+
 test('Cloudflare serves deep links from the single-page app', () => {
   const config = read('wrangler.jsonc');
   assert.equal(config.name, 'mysafaritax-com');

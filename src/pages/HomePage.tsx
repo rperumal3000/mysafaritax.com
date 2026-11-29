@@ -5,9 +5,7 @@ import { Link } from '../components/Link';
 import { catalog, contact, team, telLink, whatsappLink } from '../data';
 import { formatPrice, requestLink } from '../lib/catalog';
 import { homeSections } from '../lib/sections';
-import { goldLight, navy } from '../theme';
-
-const goldButton = { bgcolor: goldLight, color: navy, '&:hover': { bgcolor: '#f2dfb8' } };
+import { goldLight } from '../theme';
 
 const solutions = [
   ['Individual tax', 'Federal, state and local returns, nonresident filing, foreign account reporting, extensions and help with tax notices.', 'Individual services', '/shop/#individual'],
@@ -49,27 +47,30 @@ function Points({ items }: { items: readonly string[] }) {
 export function HomePage() {
   return (
     <>
-      <Box sx={{ bgcolor: navy, color: 'white', py: { xs: 8, md: 12 } }}>
+      {/* Light hero with a dark section index, as on the USLN home page. */}
+      <Box sx={{ bgcolor: 'background.default', borderBottom: '1px solid #e3e8f0', py: { xs: 6, md: 11 } }}>
         <Container maxWidth="lg" sx={{ display: 'grid', gap: 5, alignItems: 'center', gridTemplateColumns: { xs: 'minmax(0, 1fr)', md: 'minmax(0, 1.15fr) minmax(0, 1fr)' } }}>
           <div>
-          <Typography sx={{ color: goldLight, fontSize: 12, fontWeight: 800, letterSpacing: '.15em', textTransform: 'uppercase', mb: 2 }}>
+          <Typography sx={{ color: 'secondary.main', fontSize: 12, fontWeight: 800, letterSpacing: '.15em', textTransform: 'uppercase', mb: 2 }}>
             Tax · Bookkeeping · Payroll
           </Typography>
-          <Typography variant="h1" sx={{ maxWidth: 820 }}>Tax and business services built around clarity.</Typography>
-          <Typography sx={{ mt: 2.5, maxWidth: 660, color: '#cfd6e5' }}>
+          <Typography variant="h1" sx={{ maxWidth: 820 }}>
+            Tax and business services <Box component="span" sx={{ color: '#a9782d' }}>built around clarity.</Box>
+          </Typography>
+          <Typography sx={{ mt: 2.5, maxWidth: 660, color: 'text.secondary' }}>
             MySafariTax helps individuals, small and mid-size businesses and companies file accurately, keep their books in order and plan ahead.
           </Typography>
           <Stack direction={{ xs: 'column', sm: 'row' }} spacing={2} sx={{ mt: 4, alignItems: { xs: 'stretch', sm: 'flex-start' } }}>
-            <Button component={Link} href="/shop/" variant="contained" size="large" sx={goldButton}>Shop services</Button>
-            <Button component={Link} href="/#contact" variant="outlined" size="large" sx={{ color: 'white', borderColor: 'white' }}>Talk to a specialist</Button>
+            <Button component={Link} href="/shop/" variant="contained" size="large">Shop services</Button>
+            <Button component={Link} href="/#contact" variant="outlined" size="large" sx={{ bgcolor: 'white', borderColor: '#e3e8f0' }}>Talk to a specialist</Button>
           </Stack>
           </div>
           <Box
             component="nav"
             aria-label="Page sections"
             sx={{
-              display: 'grid', gap: '10px', p: { xs: 2, sm: 2.5 }, borderRadius: '20px', background: 'linear-gradient(145deg, #0b1020, #1a2545)',
-              border: '1px solid #ffffff18', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+              display: 'grid', gap: '10px', p: { xs: 2, sm: 2.5 }, borderRadius: { xs: '20px', md: '26px' }, background: 'linear-gradient(145deg, #0b1020, #1a2545)',
+              boxShadow: '0 30px 80px #0e162b29', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
             }}
           >
             {homeSections.map((section) => (
