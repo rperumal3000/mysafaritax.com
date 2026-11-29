@@ -1,5 +1,6 @@
 import { Box } from '@mui/material';
 import type { ReactNode } from 'react';
+import { ContactBar } from './ContactBar';
 import { Footer } from './Footer';
 import { Header } from './Header';
 
@@ -10,6 +11,7 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
         Skip to content
       </Box>
       <Header path={path} />
+      <ContactBar />
       <Box component="main" id="main" sx={{ flex: 1 }}>{children}</Box>
       <Footer />
     </Box>

@@ -4,7 +4,7 @@ export const mainNav = [
   ['About', '/#about'],
   ['Solutions', '/#solutions'],
   ['Our Team', '/#team'],
-  ['Quality & Security', '/#quality'],
+  ['Our Standards', '/#standards'],
   ['Shop', '/shop/'],
   ['Contact Us', '/#contact'],
 ] as const;
@@ -15,4 +15,26 @@ export const legalNav = [
   ['Security', '/security/'],
   ['Terms of Service', '/terms-of-service/'],
   ['Shop', '/shop/'],
+] as const;
+
+export const discoveryNav = [
+  ['About MySafariTax', '/#about'],
+  ['Shop', '/shop/'],
+  ['Individual tax services', '/shop/#individual'],
+  ['Business services', '/shop/#business'],
+  ['Bookkeeping', '/#bookkeeping'],
+  ['Payroll', '/#payroll'],
+  ['Our team', '/#team'],
+  ['Contact', '/#contact'],
+] as const;
+
+export const policyNav = [
+  ['Privacy Statement', '/privacy/'],
+  ['Security', '/security/'],
+  ['Terms of Service', '/terms-of-service/'],
+  ['Standards Policy', '/quality-and-security/'],
+  ['Terms of Use', '/safari-tax-llc-terms-of-use/'],
+  ['Online Tax Preparation Terms', '/my-safari-tax-terms-of-use/'],
+  ['Terms of Service (earlier)', '/mysafaritax-terms-of-service/'],
+  ['Privacy Statement (2018)', '/privacy-statement-2018/'],
 ] as const;

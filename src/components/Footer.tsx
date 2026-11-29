@@ -2,6 +2,7 @@ import { Box } from '@mui/material';
 import { legalNav } from '../lib/nav';
 import { goldLight, navy } from '../theme';
 import { BrandMark } from './Brand';
+import { Discovery } from './Discovery';
 import { Link } from './Link';
 
 /** Matches the USLN footer (safari-theme.css: .site-footer). */
@@ -14,10 +15,11 @@ export function Footer() {
         py: '48px', px: 'max(24px, calc((100% - 1200px) / 2))',
         '& a': { color: 'inherit', textDecoration: 'none' },
         '& a:hover': { color: goldLight },
-        '& a:focus-visible': { outline: `2px solid ${goldLight}`, outlineOffset: 3 },
+        '& a:focus-visible, & summary:focus-visible': { outline: `2px solid ${goldLight}`, outlineOffset: 3 },
       }}
     >
-      <Box sx={{ display: 'flex', alignItems: 'center', gap: '12px', pt: '35px', borderTop: '1px solid #ffffff30' }}>
+      <Discovery />
+      <Box sx={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
         <BrandMark />
         <div>
           <Box component="strong" sx={{ display: 'block', fontSize: '1rem' }}>MySafariTax</Box>
@@ -31,7 +33,7 @@ export function Footer() {
       </Box>
       <Box sx={{ display: 'flex', justifyContent: 'space-between', gap: '20px', color: '#7f8aa1', fontSize: '.78rem', '@media (max-width:640px)': { flexDirection: 'column' } }}>
         <span>© {new Date().getFullYear()} MySafariTax. All rights reserved. · v{__APP_VERSION__}</span>
-        <Box component="nav" aria-label="Footer links" sx={{ display: 'flex', flexWrap: 'wrap', gap: '10px 18px', '& a': { whiteSpace: 'nowrap', '@media (max-width:640px)': { py: '8px' } } }}>
+        <Box component="nav" aria-label="Footer links" sx={{ display: 'flex', flexWrap: 'wrap', gap: '0 18px', '& a': { whiteSpace: 'nowrap', '@media (max-width:640px)': { py: '14px' } } }}>
           {legalNav.map(([label, href]) => <Link key={href} href={href}>{label}</Link>)}
         </Box>
       </Box>
